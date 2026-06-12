@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Definiciones breves y enlazables para estudiar costos, competencia perfecta y monopolio.">
+
+<title>Glosario – Microeconomía</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a0f9fd0d421825b736dc1bbcbcba2219.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles/custom.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Microeconomía</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Buscar"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Inicio</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./aspectos-teoricos.html"> 
+<span class="menu-text">Aspectos Teóricos</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./fundamentos-matematicos.html"> 
+<span class="menu-text">Fundamentos matemáticos</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./glosario.html" aria-current="page"> 
+<span class="menu-text">Glosario</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">En esta página</h2>
+   
+  <ul>
+  <li><a href="#glosario" id="toc-glosario" class="nav-link active" data-scroll-target="#glosario">Glosario</a>
+  <ul class="collapse">
+  <li><a href="#barreras-de-entrada" id="toc-barreras-de-entrada" class="nav-link" data-scroll-target="#barreras-de-entrada">Barreras de entrada</a></li>
+  <li><a href="#beneficio-contable" id="toc-beneficio-contable" class="nav-link" data-scroll-target="#beneficio-contable">Beneficio contable</a></li>
+  <li><a href="#beneficio-economico" id="toc-beneficio-economico" class="nav-link" data-scroll-target="#beneficio-economico">Beneficio económico</a></li>
+  <li><a href="#competencia-perfecta" id="toc-competencia-perfecta" class="nav-link" data-scroll-target="#competencia-perfecta">Competencia perfecta</a></li>
+  <li><a href="#condicion-de-cierre" id="toc-condicion-de-cierre" class="nav-link" data-scroll-target="#condicion-de-cierre">Condición de cierre</a></li>
+  <li><a href="#costo-fijo" id="toc-costo-fijo" class="nav-link" data-scroll-target="#costo-fijo">Costo fijo</a></li>
+  <li><a href="#costo-marginal" id="toc-costo-marginal" class="nav-link" data-scroll-target="#costo-marginal">Costo marginal</a></li>
+  <li><a href="#costo-total" id="toc-costo-total" class="nav-link" data-scroll-target="#costo-total">Costo total</a></li>
+  <li><a href="#costo-total-medio" id="toc-costo-total-medio" class="nav-link" data-scroll-target="#costo-total-medio">Costo total medio</a></li>
+  <li><a href="#costo-variable" id="toc-costo-variable" class="nav-link" data-scroll-target="#costo-variable">Costo variable</a></li>
+  <li><a href="#costo-variable-medio" id="toc-costo-variable-medio" class="nav-link" data-scroll-target="#costo-variable-medio">Costo variable medio</a></li>
+  <li><a href="#costos" id="toc-costos" class="nav-link" data-scroll-target="#costos">Costos</a></li>
+  <li><a href="#demanda-de-mercado" id="toc-demanda-de-mercado" class="nav-link" data-scroll-target="#demanda-de-mercado">Demanda de mercado</a></li>
+  <li><a href="#demanda-firma-competitiva" id="toc-demanda-firma-competitiva" class="nav-link" data-scroll-target="#demanda-firma-competitiva">Demanda enfrentada por la firma competitiva</a></li>
+  <li><a href="#demanda-inversa" id="toc-demanda-inversa" class="nav-link" data-scroll-target="#demanda-inversa">Demanda inversa</a></li>
+  <li><a href="#excedente-del-productor" id="toc-excedente-del-productor" class="nav-link" data-scroll-target="#excedente-del-productor">Excedente del productor</a></li>
+  <li><a href="#ingreso-marginal" id="toc-ingreso-marginal" class="nav-link" data-scroll-target="#ingreso-marginal">Ingreso marginal</a></li>
+  <li><a href="#ingreso-total" id="toc-ingreso-total" class="nav-link" data-scroll-target="#ingreso-total">Ingreso total</a></li>
+  <li><a href="#monopolio" id="toc-monopolio" class="nav-link" data-scroll-target="#monopolio">Monopolio</a></li>
+  <li><a href="#oferta-de-corto-plazo" id="toc-oferta-de-corto-plazo" class="nav-link" data-scroll-target="#oferta-de-corto-plazo">Oferta de corto plazo</a></li>
+  <li><a href="#perdida-irrecuperable-de-eficiencia" id="toc-perdida-irrecuperable-de-eficiencia" class="nav-link" data-scroll-target="#perdida-irrecuperable-de-eficiencia">Pérdida irrecuperable de eficiencia</a></li>
+  <li><a href="#salida-de-largo-plazo" id="toc-salida-de-largo-plazo" class="nav-link" data-scroll-target="#salida-de-largo-plazo">Salida de largo plazo</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Glosario</h1>
+</div>
+
+<div>
+  <div class="description">
+    Definiciones breves y enlazables para estudiar costos, competencia perfecta y monopolio.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="glosario" class="level1">
+<h1>Glosario</h1>
+<div class="info-strip">
+<p>Usa este glosario como referencia rápida: cada término tiene un ancla estable que puede enlazarse desde otras páginas con el formato <code>[término](glosario.qmd#ancla)</code>. Las definiciones son breves por diseño y se ampliarán en etapas posteriores si el sitio lo requiere.</p>
+</div>
+<section id="barreras-de-entrada" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="barreras-de-entrada">Barreras de entrada</h2>
+<p>Condiciones legales, tecnológicas o económicas que dificultan la entrada de nuevas firmas a un mercado.</p>
+<p><strong>Uso en ejercicios:</strong> ayudan a explicar por qué un monopolio puede mantenerse como único oferente relevante.</p>
+<p><strong>Cuidado:</strong> que existan barreras no implica automáticamente beneficio económico positivo.</p>
+</section>
+<section id="beneficio-contable" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="beneficio-contable">Beneficio contable</h2>
+<p>Diferencia entre ingresos y costos explícitos registrados.</p>
+<p><strong>Uso en ejercicios:</strong> sirve para distinguir resultados contables de decisiones económicas basadas en costos de oportunidad.</p>
+<p><strong>Cuidado:</strong> no descuenta todos los costos implícitos, por lo que puede ser positivo aunque el beneficio económico sea cero o negativo.</p>
+</section>
+<section id="beneficio-economico" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="beneficio-economico">Beneficio económico</h2>
+<p>Diferencia entre ingreso total y costo total económico, incluyendo costos explícitos e implícitos: <span class="math inline">\(\pi=IT-CT\)</span>.</p>
+<p><strong>Uso en ejercicios:</strong> permite decidir si la firma cubre todos sus costos económicos y si conviene entrar, permanecer o salir en el largo plazo.</p>
+<p><strong>Cuidado:</strong> beneficio económico cero no significa pérdida contable; significa que se cubre el costo de oportunidad.</p>
+</section>
+<section id="competencia-perfecta" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="competencia-perfecta">Competencia perfecta</h2>
+<p>Estructura de mercado en la que las firmas son precio-aceptantes y venden un bien homogéneo.</p>
+<p><strong>Uso en ejercicios:</strong> la firma competitiva que opera elige cantidad con <span class="math inline">\(P=CMg(q^*)\)</span> y luego verifica la condición de cierre.</p>
+<p><strong>Cuidado:</strong> no confundas la demanda de mercado con la demanda horizontal que enfrenta una firma individual.</p>
+</section>
+<section id="condicion-de-cierre" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="condicion-de-cierre">Condición de cierre</h2>
+<p>Regla de corto plazo según la cual una firma competitiva cierra si el precio no cubre el mínimo costo variable medio.</p>
+<p><strong>Uso en ejercicios:</strong> después de encontrar <span class="math inline">\(q^*\)</span>, compara <span class="math inline">\(P\)</span> con <span class="math inline">\(\min CVMe\)</span> para decidir si la firma produce o cierra.</p>
+<p><strong>Cuidado:</strong> no uses el costo total medio para decidir cierre de corto plazo; ese criterio corresponde a cubrir todos los costos económicos.</p>
+</section>
+<section id="costo-fijo" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="costo-fijo">Costo fijo</h2>
+<p>Componente del costo total que no cambia con la cantidad producida en el corto plazo.</p>
+<p><strong>Uso en ejercicios:</strong> se identifica como la parte constante de <span class="math inline">\(CT(q)\)</span> y no afecta el costo marginal.</p>
+<p><strong>Cuidado:</strong> aunque la firma produzca cero, el costo fijo de corto plazo permanece.</p>
+</section>
+<section id="costo-marginal" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="costo-marginal">Costo marginal</h2>
+<p>Variación del costo total ante una unidad adicional de producción; si <span class="math inline">\(CT(q)\)</span> es derivable, <span class="math inline">\(CMg(q)=dCT(q)/dq\)</span>.</p>
+<p><strong>Uso en ejercicios:</strong> se iguala con el ingreso marginal para encontrar candidatos a cantidad óptima.</p>
+<p><strong>Cuidado:</strong> no lo confundas con un costo medio; el costo marginal mide cambios, no costo por unidad promedio.</p>
+</section>
+<section id="costo-total" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="costo-total">Costo total</h2>
+<p>Suma del costo fijo y el costo variable: <span class="math inline">\(CT=CF+CV\)</span>.</p>
+<p><strong>Uso en ejercicios:</strong> permite calcular beneficio económico y derivar el costo marginal cuando se expresa como función de <span class="math inline">\(q\)</span>.</p>
+<p><strong>Cuidado:</strong> no olvides separar la parte fija antes de calcular costos medios variables.</p>
+</section>
+<section id="costo-total-medio" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="costo-total-medio">Costo total medio</h2>
+<p>Costo total por unidad producida: <span class="math inline">\(CTMe(q)=CT(q)/q\)</span>.</p>
+<p><strong>Uso en ejercicios:</strong> se compara con el precio para evaluar beneficio o pérdida económica cuando la firma produce.</p>
+<p><strong>Cuidado:</strong> no está definido para <span class="math inline">\(q=0\)</span> y no reemplaza la condición marginal de cantidad.</p>
+</section>
+<section id="costo-variable" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="costo-variable">Costo variable</h2>
+<p>Componente del costo total que depende del nivel de producción.</p>
+<p><strong>Uso en ejercicios:</strong> se usa para obtener <span class="math inline">\(CVMe\)</span> y aplicar la condición de cierre de corto plazo.</p>
+<p><strong>Cuidado:</strong> no incluyas costos fijos al calcular el costo variable medio.</p>
+</section>
+<section id="costo-variable-medio" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="costo-variable-medio">Costo variable medio</h2>
+<p>Costo variable por unidad producida: <span class="math inline">\(CVMe(q)=CV(q)/q\)</span>.</p>
+<p><strong>Uso en ejercicios:</strong> su mínimo determina el precio por debajo del cual la firma competitiva cierra en el corto plazo.</p>
+<p><strong>Cuidado:</strong> no confundas <span class="math inline">\(CVMe\)</span> con <span class="math inline">\(CTMe\)</span>; el segundo incluye el costo fijo medio.</p>
+</section>
+<section id="costos" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="costos">Costos</h2>
+<p>Conjunto de magnitudes asociadas a producir: costo fijo, costo variable, costo total, costos medios y costo marginal.</p>
+<p><strong>Uso en ejercicios:</strong> ordenan la información necesaria para decidir producción, cierre, beneficio y comparación entre mercados.</p>
+<p><strong>Cuidado:</strong> revisa siempre si el problema está en corto o largo plazo antes de aplicar una regla.</p>
+</section>
+<section id="demanda-de-mercado" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="demanda-de-mercado">Demanda de mercado</h2>
+<p>Relación entre el precio de un bien y la cantidad total demandada por todos los consumidores del mercado.</p>
+<p><strong>Uso en ejercicios:</strong> se usa para calcular precio, ingreso total e ingreso marginal cuando la firma enfrenta todo el mercado.</p>
+<p><strong>Cuidado:</strong> en competencia perfecta no es la misma curva que enfrenta una firma individual precio-aceptante.</p>
+</section>
+<section id="demanda-firma-competitiva" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="demanda-firma-competitiva">Demanda enfrentada por la firma competitiva</h2>
+<p>Demanda horizontal al precio de mercado para una firma precio-aceptante.</p>
+<p><strong>Uso en ejercicios:</strong> permite justificar que, para la firma competitiva, vender una unidad adicional agrega un ingreso igual a <span class="math inline">\(P\)</span>.</p>
+<p><strong>Cuidado:</strong> si la firma intenta cobrar más que el precio de mercado, no conserva la misma cantidad vendida.</p>
+</section>
+<section id="demanda-inversa" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="demanda-inversa">Demanda inversa</h2>
+<p>Función que expresa el precio máximo que los consumidores están dispuestos a pagar por cada cantidad: <span class="math inline">\(P=P(Q)\)</span>.</p>
+<p><strong>Uso en ejercicios:</strong> permite obtener el ingreso total como <span class="math inline">\(IT(Q)=P(Q)Q\)</span> y luego calcular el ingreso marginal.</p>
+<p><strong>Cuidado:</strong> no reemplaces el ingreso marginal por la demanda inversa en monopolio.</p>
+</section>
+<section id="excedente-del-productor" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="excedente-del-productor">Excedente del productor</h2>
+<p>Diferencia entre lo que reciben los productores y el costo marginal de producir las unidades vendidas.</p>
+<p><strong>Uso en ejercicios:</strong> suele calcularse como un área cuando la oferta o el costo marginal son lineales.</p>
+<p><strong>Cuidado:</strong> no lo confundas con beneficio económico si hay costos fijos relevantes.</p>
+</section>
+<section id="ingreso-marginal" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="ingreso-marginal">Ingreso marginal</h2>
+<p>Variación del ingreso total cuando se vende una unidad adicional; si <span class="math inline">\(IT(Q)\)</span> es derivable, <span class="math inline">\(IMg(Q)=dIT(Q)/dQ\)</span>.</p>
+<p><strong>Uso en ejercicios:</strong> se iguala con el costo marginal para encontrar la cantidad que maximiza beneficio.</p>
+<p><strong>Cuidado:</strong> en monopolio con demanda decreciente, <span class="math inline">\(IMg\)</span> queda por debajo del precio.</p>
+</section>
+<section id="ingreso-total" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="ingreso-total">Ingreso total</h2>
+<p>Monto que recibe la firma por vender su producción: <span class="math inline">\(IT(q)=P(q)q\)</span>.</p>
+<p><strong>Uso en ejercicios:</strong> se usa para calcular beneficio y derivar el ingreso marginal.</p>
+<p><strong>Cuidado:</strong> si el precio depende de la cantidad, no trates <span class="math inline">\(P\)</span> como constante al derivar.</p>
+</section>
+<section id="monopolio" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="monopolio">Monopolio</h2>
+<p>Estructura de mercado con un solo proveedor relevante de un bien sin sustitutos cercanos.</p>
+<p><strong>Uso en ejercicios:</strong> el monopolista elige cantidad con <span class="math inline">\(IMg(Q_m)=CMg(Q_m)\)</span> y luego lee el precio en la demanda.</p>
+<p><strong>Cuidado:</strong> no maximiza beneficio con <span class="math inline">\(P=CMg\)</span> salvo casos especiales.</p>
+</section>
+<section id="oferta-de-corto-plazo" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="oferta-de-corto-plazo">Oferta de corto plazo</h2>
+<p>Para una firma competitiva, corresponde al tramo del costo marginal que está por encima del mínimo costo variable medio.</p>
+<p><strong>Uso en ejercicios:</strong> permite construir la cantidad ofrecida por la firma para distintos precios de mercado.</p>
+<p><strong>Cuidado:</strong> por debajo del mínimo <span class="math inline">\(CVMe\)</span>, la cantidad ofrecida por la firma es cero.</p>
+</section>
+<section id="perdida-irrecuperable-de-eficiencia" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="perdida-irrecuperable-de-eficiencia">Pérdida irrecuperable de eficiencia</h2>
+<p>Pérdida de excedente total causada por producir una cantidad menor que la eficiente.</p>
+<p><strong>Uso en ejercicios:</strong> suele medirse como el área entre demanda y costo marginal para las unidades que dejan de producirse.</p>
+<p><strong>Cuidado:</strong> no es lo mismo que la transferencia de excedente desde consumidores hacia productores.</p>
+</section>
+<section id="salida-de-largo-plazo" class="level2 glossary-card">
+<h2 class="anchored" data-anchor-id="salida-de-largo-plazo">Salida de largo plazo</h2>
+<p>Decisión de abandonar un mercado cuando la firma no cubre el costo económico de permanecer operando.</p>
+<p><strong>Uso en ejercicios:</strong> se relaciona con beneficios económicos negativos persistentes y con el ajuste del número de firmas.</p>
+<p><strong>Cuidado:</strong> no la confundas con el cierre de corto plazo, donde algunos costos fijos siguen presentes.</p>
+</section>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<script src="scripts/main.js"></script>
+<script src="scripts/respuestas.js"></script>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

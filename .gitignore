@@ -1,0 +1,13 @@
+.quarto/
+.cache/
+.Rproj.user/
+*.Rproj
+.DS_Store
+Thumbs.db
+node_modules/
+.venv/
+__pycache__/
+/material_estudio/
+
+/.quarto/
+**/*.quarto_ipynb

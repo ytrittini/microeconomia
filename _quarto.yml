@@ -1,0 +1,42 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - aspectos-teoricos.qmd
+    - fundamentos-matematicos.qmd
+    - glosario.qmd
+  resources:
+    - scripts/
+    - assets/
+
+website:
+  title: "Microeconomía"
+  search: true
+  navbar:
+    pinned: true
+    left:
+      - href: index.qmd
+        text: Inicio
+      - href: aspectos-teoricos.qmd
+        text: Aspectos Teóricos
+      - href: fundamentos-matematicos.qmd
+        text: Fundamentos matemáticos
+      - href: glosario.qmd
+        text: Glosario
+
+format:
+  html:
+    theme: cosmo
+    css: styles/custom.css
+    lang: es
+    toc: true
+    toc-title: "En esta página"
+    toc-depth: 3
+    number-sections: false
+    smooth-scroll: true
+    code-fold: true
+    include-after-body:
+      - text: |
+          <script src="scripts/main.js"></script>
+          <script src="scripts/respuestas.js"></script>

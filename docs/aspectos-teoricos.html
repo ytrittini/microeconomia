@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Conceptos esenciales para entender costos, competencia perfecta y monopolio.">
+
+<title>Aspectos Teóricos – Microeconomía</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a0f9fd0d421825b736dc1bbcbcba2219.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles/custom.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Microeconomía</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Buscar"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Inicio</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./aspectos-teoricos.html" aria-current="page"> 
+<span class="menu-text">Aspectos Teóricos</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./fundamentos-matematicos.html"> 
+<span class="menu-text">Fundamentos matemáticos</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./glosario.html"> 
+<span class="menu-text">Glosario</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">En esta página</h2>
+   
+  <ul>
+  <li><a href="#objetivo" id="toc-objetivo" class="nav-link active" data-scroll-target="#objetivo">Objetivo</a></li>
+  <li><a href="#idea-central" id="toc-idea-central" class="nav-link" data-scroll-target="#idea-central">Idea central</a></li>
+  <li><a href="#la-firma-y-sus-costos" id="toc-la-firma-y-sus-costos" class="nav-link" data-scroll-target="#la-firma-y-sus-costos">La firma y sus costos</a></li>
+  <li><a href="#competencia-perfecta" id="toc-competencia-perfecta" class="nav-link" data-scroll-target="#competencia-perfecta">Competencia perfecta</a></li>
+  <li><a href="#monopolio" id="toc-monopolio" class="nav-link" data-scroll-target="#monopolio">Monopolio</a></li>
+  <li><a href="#visualización-comparativa" id="toc-visualización-comparativa" class="nav-link" data-scroll-target="#visualización-comparativa">Visualización comparativa</a></li>
+  <li><a href="#comparación-rápida" id="toc-comparación-rápida" class="nav-link" data-scroll-target="#comparación-rápida">Comparación rápida</a></li>
+  <li><a href="#errores-comunes" id="toc-errores-comunes" class="nav-link" data-scroll-target="#errores-comunes">Errores comunes</a></li>
+  <li><a href="#ideas-clave" id="toc-ideas-clave" class="nav-link" data-scroll-target="#ideas-clave">Ideas clave</a></li>
+  <li><a href="#referencias" id="toc-referencias" class="nav-link" data-scroll-target="#referencias">Referencias</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Aspectos Teóricos</h1>
+</div>
+
+<div>
+  <div class="description">
+    Conceptos esenciales para entender costos, competencia perfecta y monopolio.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="micro-hero">
+<div class="micro-eyebrow">
+<p>Costos y estructuras de mercado</p>
+</div>
+<section id="aspectos-teóricos" class="level1">
+<h1>Aspectos Teóricos</h1>
+<p>Base conceptual para ordenar la decisión de producción de la firma, la competencia perfecta y el monopolio. El foco está en la intuición económica: comparar ingresos y costos relevantes sin perder de vista el horizonte temporal.</p>
+</section>
+</div>
+<section id="objetivo" class="level2">
+<h2 class="anchored" data-anchor-id="objetivo">Objetivo</h2>
+<p>Reconocer cómo una firma decide cuánto producir, cuándo operar y cómo cambia esa decisión según la estructura de mercado. La página resume las ideas usadas en los capítulos y evaluaciones del curso; los desarrollos algebraicos largos quedan en <a href="./fundamentos-matematicos.html">Fundamentos matemáticos</a>.</p>
+</section>
+<section id="idea-central" class="level2">
+<h2 class="anchored" data-anchor-id="idea-central">Idea central</h2>
+<p>La firma busca maximizar su <a href="./glosario.html#beneficio-economico">beneficio económico</a>, definido como ingresos menos costos económicos. La regla general es marginal: aumentar la producción conviene mientras el ingreso adicional de vender una unidad sea mayor que el costo adicional de producirla.</p>
+<div class="info-strip">
+<p>La condición marginal ordena la decisión, pero no reemplaza las revisiones de corto y largo plazo: una firma puede producir con pérdidas en el corto plazo y, aun así, salir del mercado en el largo plazo.</p>
+</div>
+<div class="formula-grid">
+<div class="formula-box">
+<p class="formula-title">
+Beneficio económico
+</p>
+<p><span class="math display">\[
+\pi(q)=IT(q)-CT(q)
+\]</span></p>
+<p>El beneficio económico incluye costos explícitos e implícitos. Si es cero, la firma cubre el costo de oportunidad de sus recursos; no significa que esté perdiendo dinero.</p>
+</div>
+<div class="formula-box">
+<p class="formula-title">
+Regla marginal base
+</p>
+<p><span class="math display">\[
+IMg(q)=CMg(q)
+\]</span></p>
+<p>La forma concreta depende del mercado. En competencia perfecta <span class="math inline">\(IMg=P\)</span>; en monopolio el ingreso marginal se calcula desde la demanda.</p>
+</div>
+</div>
+</section>
+<section id="la-firma-y-sus-costos" class="level2">
+<h2 class="anchored" data-anchor-id="la-firma-y-sus-costos">La firma y sus costos</h2>
+<p>En el corto plazo, la firma distingue entre <a href="./glosario.html#costo-fijo">costo fijo</a> y <a href="./glosario.html#costo-variable">costo variable</a>. El <a href="./glosario.html#costo-total">costo total</a> suma ambos:</p>
+<p><span class="math display">\[
+CT(q)=CF+CV(q)
+\]</span></p>
+<p>El <a href="./glosario.html#costo-marginal">costo marginal</a> mide cuánto aumenta el costo al producir una unidad adicional. Por eso guía la decisión de cantidad. En cambio, los costos medios ayudan a interpretar beneficios, pérdidas y cierre: el <a href="./glosario.html#costo-variable-medio">costo variable medio</a> es clave para el cierre de corto plazo, mientras que el <a href="./glosario.html#costo-total-medio">costo total medio</a> permite evaluar si la firma cubre todos sus costos económicos.</p>
+</section>
+<section id="competencia-perfecta" class="level2">
+<h2 class="anchored" data-anchor-id="competencia-perfecta">Competencia perfecta</h2>
+<p>En <a href="./glosario.html#competencia-perfecta">competencia perfecta</a>, muchas firmas venden un producto homogéneo y cada una toma el precio de mercado como dado. La <a href="./glosario.html#demanda-de-mercado">demanda de mercado</a> puede tener pendiente negativa, pero la <a href="./glosario.html#demanda-firma-competitiva">demanda enfrentada por una firma competitiva</a> es horizontal al precio vigente: si intenta cobrar más, pierde sus ventas.</p>
+<p>Como la firma puede vender unidades adicionales al mismo precio, su <a href="./glosario.html#ingreso-marginal">ingreso marginal</a> coincide con <span class="math inline">\(P\)</span>. Si produce una cantidad interior, la condición es:</p>
+<p><span class="math display">\[
+P=CMg(q^*)
+\]</span></p>
+<p>Esta igualdad no basta para decidir si opera. En el corto plazo, la <a href="./glosario.html#condicion-de-cierre">condición de cierre</a> compara el precio con el mínimo costo variable medio:</p>
+<p><span class="math display">\[
+P&lt;\min CVMe(q) \Rightarrow q^*=0
+\]</span></p>
+<p>Si <span class="math inline">\(CVMe(q^*)\leq P&lt;CTMe(q^*)\)</span>, la firma produce con beneficio económico negativo, porque al menos cubre sus costos variables y parte del costo fijo. En el largo plazo, la <a href="./glosario.html#salida-de-largo-plazo">entrada y salida</a> ajusta el número de firmas: beneficios económicos positivos atraen entrada y pérdidas persistentes inducen salida.</p>
+</section>
+<section id="monopolio" class="level2">
+<h2 class="anchored" data-anchor-id="monopolio">Monopolio</h2>
+<p>Un <a href="./glosario.html#monopolio">monopolio</a> es un mercado abastecido por un único vendedor relevante de un bien sin sustitutos cercanos. A diferencia de la firma competitiva, el monopolista enfrenta la demanda de mercado. Para vender más, normalmente debe bajar el precio de todas las unidades vendidas; por eso, con demanda decreciente:</p>
+<p><span class="math display">\[
+IMg(Q)&lt;P(Q)
+\]</span></p>
+<p>La cantidad monopólica se obtiene con:</p>
+<p><span class="math display">\[
+IMg(Q_m)=CMg(Q_m)
+\]</span></p>
+<p>Luego el precio <span class="math inline">\(P_m\)</span> se lee en la curva de demanda, no en la curva de ingreso marginal. El monopolio no maximiza donde <span class="math inline">\(P=CMg\)</span>, salvo casos especiales. Además, no siempre tiene beneficios económicos positivos: si la demanda es baja o los costos son altos, puede obtener pérdidas.</p>
+<p>Con costos comparables, el monopolio tiende a producir menos y cobrar más que el resultado competitivo. Esa restricción de cantidad puede generar <a href="./glosario.html#perdida-irrecuperable-de-eficiencia">pérdida irrecuperable de eficiencia</a>, porque quedan intercambios mutuamente beneficiosos sin realizarse.</p>
+</section>
+<section id="visualización-comparativa" class="level2">
+<h2 class="anchored" data-anchor-id="visualización-comparativa">Visualización comparativa</h2>
+<div id="comparacion-perfecta-monopolio" class="market-compare-shell market-diagram-shell" aria-label="Comparación visual entre competencia perfecta y monopolio">
+  <div class="market-compare-header">
+    <p class="interactive-kicker">Visualización comparativa</p>
+    <h3 class="anchored">Dos reglas, dos lecturas del precio</h3>
+  </div>
+  <div class="market-panels">
+    <section class="market-panel" aria-labelledby="competencia-diagrama">
+      <h4 id="competencia-diagrama" class="anchored">Competencia perfecta</h4>
+      <p class="market-equation">La firma toma \(P\) como dado y produce donde \(P=CMg\).</p>
+      <svg class="market-diagram-svg" viewbox="0 0 320 230" role="img" aria-label="Precio horizontal intersecta el costo marginal en la cantidad competitiva">
+        <line class="market-axis" x1="45" y1="190" x2="285" y2="190"></line>
+        <line class="market-axis" x1="45" y1="190" x2="45" y2="22"></line>
+        <line class="market-guide" x1="45" y1="100" x2="274" y2="100"></line>
+        <line class="market-line-primary" x1="66" y1="176" x2="270" y2="46"></line>
+        <line class="market-guide" x1="185" y1="100" x2="185" y2="190"></line>
+        <circle class="market-point-primary" cx="185" cy="100" r="5"></circle>
+        <text x="52" y="91">P = IMg</text>
+        <text x="232" y="57">CMg</text>
+        <text x="176" y="210">q*</text>
+        <text x="286" y="207">q</text>
+        <text x="23" y="31">P</text>
+      </svg>
+      <p class="market-diagram-caption">La firma individual no mueve el precio; decide cantidad comparando precio y costo marginal.</p>
+    </section>
+    <section class="market-panel" aria-labelledby="monopolio-diagrama">
+      <h4 id="monopolio-diagrama" class="anchored">Monopolio</h4>
+      <p class="market-equation">Elige \(Q_m\) con \(IMg=CMg\) y cobra el precio indicado por la demanda.</p>
+      <svg class="market-diagram-svg" viewbox="0 0 320 230" role="img" aria-label="Ingreso marginal intersecta costo marginal, luego el precio se lee en la demanda">
+        <line class="market-axis" x1="45" y1="190" x2="285" y2="190"></line>
+        <line class="market-axis" x1="45" y1="190" x2="45" y2="22"></line>
+        <path class="market-loss-area" d="M130 84 L185 120 L130 120 Z"></path>
+        <line class="market-line-primary" x1="60" y1="40" x2="270" y2="175"></line>
+        <line class="market-line-muted" x1="60" y1="40" x2="190" y2="190"></line>
+        <line class="market-line-secondary" x1="45" y1="120" x2="270" y2="120"></line>
+        <line class="market-guide" x1="130" y1="84" x2="130" y2="190"></line>
+        <line class="market-guide" x1="45" y1="84" x2="130" y2="84"></line>
+        <line class="market-guide" x1="185" y1="120" x2="185" y2="190"></line>
+        <circle class="market-point-primary" cx="130" cy="84" r="5"></circle>
+        <circle class="market-point-secondary" cx="185" cy="120" r="5"></circle>
+        <text x="246" y="169">D</text>
+        <text x="184" y="181">IMg</text>
+        <text x="232" y="112">CMg</text>
+        <text x="48" y="77">Pm</text>
+        <text x="119" y="210">Qm</text>
+        <text x="175" y="210">Qc</text>
+        <text x="286" y="207">Q</text>
+        <text x="23" y="31">P</text>
+      </svg>
+      <p class="market-diagram-caption">La brecha \(Q_m&lt;Q_c\) representa la intuición de menor cantidad y mayor precio en el caso monopólico comparable.</p>
+    </section>
+  </div>
+  <p class="market-note">La figura es conceptual: resume las reglas del curso y no corresponde a un ejercicio numérico específico.</p>
+</div>
+</section>
+<section id="comparación-rápida" class="level2">
+<h2 class="anchored" data-anchor-id="comparación-rápida">Comparación rápida</h2>
+<div class="comparison-table-wrap" role="region" aria-label="Tabla comparativa entre competencia perfecta y monopolio" tabindex="0">
+
+<table class="comparison-table caption-top table">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th" scope="col">Aspecto</th>
+<th data-quarto-table-cell-role="th" scope="col">Competencia perfecta</th>
+<th data-quarto-table-cell-role="th" scope="col">Monopolio</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th" scope="row">Número de firmas</th>
+<td data-label="Competencia perfecta">Muchas firmas pequeñas frente al mercado.</td>
+<td data-label="Monopolio">Un vendedor relevante.</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th" scope="row">Producto</th>
+<td data-label="Competencia perfecta">Homogéneo bajo los supuestos del modelo.</td>
+<td data-label="Monopolio">Sin sustitutos cercanos.</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th" scope="row">Precio</th>
+<td data-label="Competencia perfecta">La firma toma \(P\) como dado.</td>
+<td data-label="Monopolio">Elige cantidad y el precio sale de la demanda.</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th" scope="row">Demanda enfrentada</th>
+<td data-label="Competencia perfecta">Horizontal para la firma individual; no es la demanda de mercado.</td>
+<td data-label="Monopolio">Demanda de mercado.</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th" scope="row">Ingreso marginal</th>
+<td data-label="Competencia perfecta">\(IMg=P\).</td>
+<td data-label="Monopolio">Con demanda decreciente, \(IMg&lt;P\).</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th" scope="row">Regla de producción</th>
+<td data-label="Competencia perfecta">Si opera, \(P=CMg\).</td>
+<td data-label="Monopolio">\(IMg=CMg\), luego precio en demanda.</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th" scope="row">Corto plazo</th>
+<td data-label="Competencia perfecta">Puede producir con pérdidas si cubre costos variables.</td>
+<td data-label="Monopolio">También compara ingreso marginal y costo marginal; sus beneficios pueden ser positivos, cero o negativos.</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th" scope="row">Largo plazo</th>
+<td data-label="Competencia perfecta">Con libre entrada y salida, el beneficio económico tiende a cero.</td>
+<td data-label="Monopolio">Las <a href="glosario.html#barreras-de-entrada">barreras de entrada</a> pueden sostener beneficios económicos positivos, pero no los garantizan.</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th" scope="row">Eficiencia</th>
+<td data-label="Competencia perfecta">Bajo supuestos ideales, agota las ganancias del intercambio.</td>
+<td data-label="Monopolio">Puede generar pérdida irrecuperable de eficiencia al restringir cantidad.</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</section>
+<section id="errores-comunes" class="level2">
+<h2 class="anchored" data-anchor-id="errores-comunes">Errores comunes</h2>
+<div class="warning-block">
+<ul>
+<li>Confundir <a href="./glosario.html#beneficio-economico">beneficio económico</a> con <a href="./glosario.html#beneficio-contable">beneficio contable</a>: el primero descuenta costos de oportunidad.</li>
+<li>Interpretar beneficio económico cero como pérdida. En realidad, la firma cubre su retorno normal.</li>
+<li>Decir que una firma con pérdidas siempre debe cerrar. En el corto plazo debe revisar si cubre el costo variable medio.</li>
+<li>Confundir cierre de corto plazo con salida de largo plazo: cerrar es producir <span class="math inline">\(q=0\)</span> temporalmente; salir implica abandonar el mercado.</li>
+<li>Usar <span class="math inline">\(P=CMg\)</span> para monopolio. La regla monopólica es <span class="math inline">\(IMg=CMg\)</span>.</li>
+<li>Calcular el precio monopólico usando <span class="math inline">\(IMg\)</span>. Después de obtener <span class="math inline">\(Q_m\)</span>, el precio se lee en la demanda.</li>
+<li>Confundir la demanda de mercado con la demanda enfrentada por una firma competitiva individual.</li>
+<li>Afirmar que el monopolio siempre tiene beneficios positivos. Puede tenerlos si la demanda y las barreras lo permiten, pero no es automático.</li>
+</ul>
+</div>
+</section>
+<section id="ideas-clave" class="level2">
+<h2 class="anchored" data-anchor-id="ideas-clave">Ideas clave</h2>
+<ul>
+<li>La decisión marginal compara ingreso adicional y costo adicional.</li>
+<li>En competencia perfecta, la firma individual toma el precio como dado y por eso <span class="math inline">\(IMg=P\)</span>.</li>
+<li>La condición de cierre de corto plazo depende de <span class="math inline">\(CVMe\)</span>, no de <span class="math inline">\(CTMe\)</span>.</li>
+<li>En monopolio, <span class="math inline">\(IMg&lt;P\)</span> cuando la demanda tiene pendiente negativa; primero se elige <span class="math inline">\(Q_m\)</span> y luego se lee <span class="math inline">\(P_m\)</span> en la demanda.</li>
+<li>La comparación entre <span class="math inline">\(Q_m\)</span> y <span class="math inline">\(Q_c\)</span> ayuda a entender la pérdida irrecuperable de eficiencia.</li>
+</ul>
+</section>
+<section id="referencias" class="level2">
+<h2 class="anchored" data-anchor-id="referencias">Referencias</h2>
+<ul>
+<li>Material oficial del curso: <code>material_estudio/Capítulo 10 - Los costes (2).pdf</code>, usado para conceptos de costos fijos, variables, medios y marginales.</li>
+<li>Material oficial del curso: <code>material_estudio/Capítulo 11 - La competencia perfecta (2).pdf</code>, usado para precio-aceptación, condición <span class="math inline">\(P=CMg\)</span>, cierre de corto plazo y ajuste de largo plazo por entrada y salida.</li>
+<li>Material oficial del curso: <code>material_estudio/Capítulo 12 - El monopolio (2).pdf</code>, usado para demanda enfrentada por el monopolista, ingreso marginal, regla <span class="math inline">\(IMg=CMg\)</span> y eficiencia.</li>
+<li>Material oficial del curso: <code>material_estudio/Control 4 P2013.pdf</code>, usado para reforzar errores conceptuales sobre monopolio y la regla <span class="math inline">\(IMg=CMg\)</span>.</li>
+<li>Material oficial del curso: <code>material_estudio/Control 4 P2022.pdf</code>, usado para reforzar cierre de corto plazo, competencia perfecta y equilibrio de largo plazo.</li>
+<li>Material oficial del curso: <code>material_estudio/Repaso_Control_4.pdf</code>, usado para reforzar la regla marginal, la condición de cierre y la comparación entre competencia perfecta y monopolio.</li>
+</ul>
+<p>No se usaron fuentes externas.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<script src="scripts/main.js"></script>
+<script src="scripts/respuestas.js"></script>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

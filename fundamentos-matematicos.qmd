@@ -1,0 +1,663 @@
+---
+title: "Fundamentos matemáticos"
+description: "Fórmulas, procedimientos y ejercicios para estudiar costos, competencia perfecta y monopolio."
+---
+
+## Objetivo
+
+Esta página reúne las herramientas algebraicas básicas para resolver ejercicios de [costos](glosario.qmd#costos), [competencia perfecta](glosario.qmd#competencia-perfecta) y [monopolio](glosario.qmd#monopolio). El foco está en identificar funciones, derivar costos marginales, aplicar condiciones de óptimo y comparar resultados competitivos con resultados monopólicos.
+
+::: {.info-strip}
+Las respuestas de ejercicios quedan ocultas para permitir práctica previa y revisión posterior del desarrollo.
+:::
+
+## Fórmulas esenciales
+
+::: {.formula-grid}
+::: {.formula-box}
+<p class="formula-title">Beneficio económico</p>
+
+$$
+\pi(q)=IT(q)-CT(q)
+$$
+
+En competencia perfecta, la firma toma el precio como dado:
+
+$$
+IT(q)=Pq
+$$
+
+$$
+\pi(q)=Pq-CT(q)
+$$
+:::
+
+::: {.formula-box}
+<p class="formula-title">Costos de producción</p>
+
+$$
+CT(q)=CF+CV(q)
+$$
+
+$$
+CFMe(q)=\frac{CF}{q}
+$$
+
+$$
+CVMe(q)=\frac{CV(q)}{q}
+$$
+
+$$
+CTMe(q)=\frac{CT(q)}{q}
+$$
+
+$$
+CTMe(q)=CFMe(q)+CVMe(q)
+$$
+
+$$
+CMg(q)=\frac{dCT(q)}{dq}
+$$
+:::
+
+::: {.formula-box}
+<p class="formula-title">Competencia perfecta</p>
+
+Si la firma produce una cantidad interior, la condición de óptimo es:
+
+$$
+P=CMg(q^*)
+$$
+
+La firma opera en el corto plazo solo si cubre al menos el costo variable medio:
+
+$$
+P \geq \min CVMe(q)
+$$
+
+Por tanto, la condición de cierre es:
+
+$$
+P < \min CVMe(q)\Rightarrow q^*=0
+$$
+:::
+
+::: {.formula-box}
+<p class="formula-title">Oferta de mercado</p>
+
+Si cada firma tiene oferta inversa:
+
+$$
+P=c+dq_i
+$$
+
+y existen \(n\) firmas idénticas:
+
+$$
+q_i(P)=\frac{P-c}{d}
+$$
+
+$$
+Q(P)=n\frac{P-c}{d}
+$$
+
+Forma inversa:
+
+$$
+P(Q)=c+\frac{d}{n}Q
+$$
+:::
+
+::: {.formula-box}
+<p class="formula-title">Monopolio lineal</p>
+
+Demanda inversa:
+
+$$
+P(Q)=a-bQ
+$$
+
+Ingreso total:
+
+$$
+IT(Q)=P(Q)Q=aQ-bQ^2
+$$
+
+Ingreso marginal:
+
+$$
+IMg(Q)=a-2bQ
+$$
+
+Cantidad monopólica:
+
+$$
+IMg(Q_m)=CMg(Q_m)
+$$
+:::
+
+::: {.formula-box}
+<p class="formula-title">Comparación con competencia</p>
+
+Precio monopólico:
+
+$$
+P_m=P(Q_m)
+$$
+
+Cantidad competitiva de referencia:
+
+$$
+P(Q_c)=CMg(Q_c)
+$$
+
+En el caso lineal usado en los ejercicios, si \(Q_c>Q_m\), la pérdida irrecuperable de eficiencia se representa como un área triangular:
+
+$$
+PIE=\frac{(P_m-CMg(Q_m))(Q_c-Q_m)}{2}
+$$
+:::
+:::
+
+## Costos de la firma
+
+Para resolver ejercicios de costos conviene separar primero la parte fija y la variable. Si \(CT(q)=CF+CV(q)\), el [costo fijo](glosario.qmd#costo-fijo) no cambia con la producción, mientras que el [costo variable](glosario.qmd#costo-variable) sí depende de \(q\). El [costo marginal](glosario.qmd#costo-marginal) mide cuánto aumenta el costo total al producir una unidad adicional; cuando la función es derivable, se obtiene derivando \(CT(q)\).
+
+En funciones cuadráticas como:
+
+$$
+CT(q)=F+cq+dq^2
+$$
+
+se tiene:
+
+$$
+CV(q)=cq+dq^2
+$$
+
+$$
+CMg(q)=c+2dq
+$$
+
+$$
+CVMe(q)=c+dq
+$$
+
+$$
+CTMe(q)=\frac{F}{q}+c+dq
+$$
+
+El mínimo de \(CVMe\) es clave para la [condición de cierre](glosario.qmd#condicion-de-cierre): si el precio cae por debajo de ese mínimo, producir genera pérdidas mayores que cerrar.
+
+## Competencia perfecta
+
+Una firma competitiva es precio-aceptante. Por eso su ingreso marginal coincide con el precio de mercado y la regla de producción se escribe:
+
+$$
+P=CMg(q^*)
+$$
+
+Esta igualdad indica cuánto producir si la firma opera, pero no basta por sí sola. Después de encontrar \(q^*\), hay que revisar si el precio cubre los costos variables. Si \(P<\min CVMe\), la firma cierra en el corto plazo; si \(CVMe(q^*)\leq P<CTMe(q^*)\), produce con pérdidas, porque esas pérdidas son menores que pagar todo el costo fijo sin producir.
+
+## Monopolio
+
+El monopolista enfrenta toda la demanda de mercado. Si quiere vender más, debe bajar el precio, por lo que su [ingreso marginal](glosario.qmd#ingreso-marginal) queda por debajo de la demanda. Con demanda lineal \(P=a-bQ\), el ingreso marginal tiene la misma ordenada de origen y el doble de pendiente:
+
+$$
+IMg(Q)=a-2bQ
+$$
+
+La cantidad monopólica se obtiene igualando \(IMg\) con \(CMg\). Luego el precio se calcula reemplazando \(Q_m\) en la demanda. La comparación con la cantidad competitiva muestra la [pérdida irrecuperable de eficiencia](glosario.qmd#perdida-irrecuperable-de-eficiencia) cuando el monopolio restringe producción respecto del resultado eficiente.
+
+## Visualización interactiva
+
+::: {.interactive-grid}
+<div id="costos-interactivo" class="interactive-card" data-interactive="costos">
+  <div class="interactive-placeholder">
+    <p class="interactive-kicker">Costos de la firma</p>
+    <h3>Curvas de costos</h3>
+    <p>Cargando controles de costos.</p>
+  </div>
+</div>
+
+<div id="monopolio-interactivo" class="interactive-card" data-interactive="monopolio">
+  <div class="interactive-placeholder">
+    <p class="interactive-kicker">Monopolio lineal</p>
+    <h3>Demanda, ingreso marginal y costo marginal</h3>
+    <p>Cargando controles de monopolio.</p>
+  </div>
+</div>
+:::
+
+## Ejercicios resueltos
+
+::: {.exercise-block}
+### Ejercicio resuelto 1: oferta individual y oferta de mercado
+
+Fuente base: `Repaso_Control_4.pdf`.
+
+Una firma competitiva tiene:
+
+$$
+CT(q)=20+2q+q^2
+$$
+
+1. Calcule \(CMg(q)\).
+2. Obtenga la oferta individual.
+3. Si hay 100 firmas idénticas, obtenga la oferta de mercado.
+
+<details class="respuesta">
+<summary>Ver respuesta paso a paso</summary>
+
+El costo marginal se obtiene derivando el costo total:
+
+$$
+CMg(q)=\frac{dCT}{dq}=2+2q
+$$
+
+En competencia perfecta, la firma produce donde \(P=CMg(q)\):
+
+$$
+P=2+2q
+$$
+
+Despejando la oferta individual:
+
+$$
+q(P)=\frac{P-2}{2}
+$$
+
+Si hay 100 firmas idénticas, se suman horizontalmente sus ofertas:
+
+$$
+Q(P)=100\cdot\frac{P-2}{2}=50(P-2)
+$$
+
+Forma inversa de la oferta de mercado:
+
+$$
+P=2+\frac{1}{50}Q
+$$
+
+</details>
+:::
+
+::: {.exercise-block}
+### Ejercicio resuelto 2: cierre de corto plazo
+
+Fuente base: `Control 4 P2022.pdf`.
+
+Una firma tiene:
+
+$$
+CT(q)=q^2+5q+50
+$$
+
+$$
+CMg(q)=2q+5
+$$
+
+Enfrenta \(P=15\).
+
+1. Encuentre \(q^*\).
+2. Calcule el beneficio.
+3. Determine si debe cerrar.
+
+<details class="respuesta">
+<summary>Ver respuesta paso a paso</summary>
+
+Primero se aplica la condición de óptimo para una firma competitiva:
+
+$$
+P=CMg(q)
+$$
+
+$$
+15=2q+5
+$$
+
+$$
+q^*=5
+$$
+
+Ingreso total:
+
+$$
+IT=15\cdot 5=75
+$$
+
+Costo total en \(q=5\):
+
+$$
+CT(5)=5^2+5(5)+50=100
+$$
+
+Beneficio:
+
+$$
+\pi=IT-CT=75-100=-25
+$$
+
+Aunque la firma tiene pérdidas, no necesariamente debe cerrar. El costo variable es:
+
+$$
+CV(q)=q^2+5q
+$$
+
+$$
+CV(5)=5^2+5(5)=50
+$$
+
+Como:
+
+$$
+IT=75>CV(5)=50
+$$
+
+conviene producir. La firma pierde \(25\), pero si cerrara perdería el costo fijo completo, \(50\).
+
+</details>
+:::
+
+::: {.exercise-block}
+### Ejercicio resuelto 3: monopolio, precio, cantidad, PIE y beneficio
+
+Fuente base: `Control 4 P2013.pdf`.
+
+Un monopolio enfrenta:
+
+$$
+P=400-2Q
+$$
+
+Su costo total es:
+
+$$
+CT=3Q^2+20
+$$
+
+Por tanto:
+
+$$
+CMg=6Q
+$$
+
+y el ingreso marginal es:
+
+$$
+IMg=400-4Q
+$$
+
+1. Encuentre \(Q_m\) y \(P_m\).
+2. Calcule la cantidad competitiva de referencia.
+3. Calcule la pérdida irrecuperable de eficiencia.
+4. Calcule el beneficio económico del monopolio.
+
+<details class="respuesta">
+<summary>Ver respuesta paso a paso</summary>
+
+El monopolio maximiza beneficio donde:
+
+$$
+IMg=CMg
+$$
+
+$$
+400-4Q=6Q
+$$
+
+$$
+400=10Q
+$$
+
+$$
+Q_m=40
+$$
+
+El precio monopólico se obtiene en la demanda:
+
+$$
+P_m=400-2(40)=320
+$$
+
+La cantidad competitiva de referencia iguala demanda y costo marginal:
+
+$$
+400-2Q=6Q
+$$
+
+$$
+Q_c=50
+$$
+
+Para el alto del triángulo de pérdida irrecuperable se usa la brecha entre \(P_m\) y \(CMg(Q_m)\). Como en el óptimo monopólico \(CMg(Q_m)=IMg(Q_m)\):
+
+$$
+CMg(40)=6(40)=240
+$$
+
+La pérdida irrecuperable de eficiencia es:
+
+$$
+PIE=\frac{(320-240)(50-40)}{2}=400
+$$
+
+El beneficio económico es:
+
+$$
+\pi=P_mQ_m-CT(Q_m)
+$$
+
+$$
+\pi=320(40)-[3(40)^2+20]
+$$
+
+$$
+\pi=12800-4820=7980
+$$
+
+</details>
+:::
+
+## Ejercicios propuestos
+
+::: {.exercise-block}
+### Ejercicio propuesto 1: ingreso marginal con demanda lineal
+
+Fuente base: capítulo oficial de monopolio.
+
+Un monopolista enfrenta:
+
+$$
+P=100-2Q
+$$
+
+Obtenga \(IT(Q)\) e \(IMg(Q)\).
+
+<details class="respuesta">
+<summary>Ver respuesta</summary>
+
+El ingreso total es:
+
+$$
+IT(Q)=P(Q)Q
+$$
+
+$$
+IT(Q)=(100-2Q)Q=100Q-2Q^2
+$$
+
+El ingreso marginal es la derivada del ingreso total:
+
+$$
+IMg(Q)=\frac{dIT}{dQ}=100-4Q
+$$
+
+</details>
+:::
+
+::: {.exercise-block}
+### Ejercicio propuesto 2: excedente agregado de productores
+
+Fuente base: `Control 4 P2022.pdf`.
+
+Un mercado competitivo tiene 25 firmas idénticas. La oferta individual de corto plazo es:
+
+$$
+P=5+3q
+$$
+
+Si el precio de mercado es \(P=17\), calcule producción individual, producción total y excedente agregado de productores.
+
+<details class="respuesta">
+<summary>Ver respuesta</summary>
+
+Producción individual:
+
+$$
+17=5+3q
+$$
+
+$$
+q=4
+$$
+
+Producción total:
+
+$$
+Q=25\cdot 4=100
+$$
+
+El excedente del productor de cada firma es el área triangular entre el precio y la oferta:
+
+$$
+EP_i=\frac{(17-5)\cdot 4}{2}=24
+$$
+
+Excedente agregado:
+
+$$
+EAP=25\cdot 24=600
+$$
+
+</details>
+:::
+
+::: {.exercise-block}
+### Ejercicio propuesto 3: precio de largo plazo
+
+Fuente base: `Control 4 P2022.pdf`.
+
+En un mercado competitivo de largo plazo con libre entrada, todas las firmas tienen:
+
+$$
+CT(q)=4q^3-16q^2+60q
+$$
+
+Encuentre el costo medio y el precio de equilibrio de largo plazo.
+
+<details class="respuesta">
+<summary>Ver respuesta</summary>
+
+El costo medio es:
+
+$$
+CTMe(q)=\frac{CT(q)}{q}=4q^2-16q+60
+$$
+
+Con libre entrada, el precio de largo plazo corresponde al mínimo del costo medio. Derivamos:
+
+$$
+\frac{dCTMe}{dq}=8q-16
+$$
+
+Igualando a cero:
+
+$$
+8q-16=0
+$$
+
+$$
+q=2
+$$
+
+Evaluamos el costo medio:
+
+$$
+CTMe(2)=4(2)^2-16(2)+60=44
+$$
+
+Por tanto:
+
+$$
+P^*=44
+$$
+
+</details>
+:::
+
+::: {.exercise-block}
+### Ejercicio propuesto 4: producir con pérdidas
+
+Fuente base: `Repaso_Control_4.pdf` y capítulo oficial de competencia perfecta.
+
+Explique por qué una firma competitiva con pérdidas puede seguir produciendo en el corto plazo.
+
+<details class="respuesta">
+<summary>Ver respuesta</summary>
+
+En el corto plazo, el costo fijo debe pagarse aunque la firma produzca cero. Por eso la comparación relevante no es solo si \(\pi<0\), sino si producir permite cubrir los costos variables.
+
+Si:
+
+$$
+CVMe(q^*)\leq P<CTMe(q^*)
+$$
+
+la firma tiene pérdidas, pero produce porque sus ingresos cubren los costos variables y una parte del costo fijo. Si cerrara, perdería todo el costo fijo. En cambio, si:
+
+$$
+P<\min CVMe(q)
+$$
+
+conviene cerrar.
+
+</details>
+:::
+
+::: {.exercise-block}
+### Ejercicio propuesto 5: monopolio y tramo inelástico
+
+Fuente base: `Repaso_Control_4.pdf`.
+
+Explique por qué un monopolista con demanda lineal no produce en el tramo inelástico de la demanda.
+
+<details class="respuesta">
+<summary>Ver respuesta</summary>
+
+En el tramo inelástico, el ingreso marginal es negativo. Si el monopolista reduce la cantidad, el ingreso total aumenta y el costo total disminuye. Ambas fuerzas elevan el beneficio, por lo que producir en el tramo inelástico no puede ser óptimo.
+
+Con demanda lineal, el monopolista elige una cantidad donde:
+
+$$
+IMg(Q)=CMg(Q)
+$$
+
+Como normalmente \(CMg(Q)\geq 0\), el óptimo relevante debe estar donde \(IMg(Q)\geq 0\), es decir, en el tramo elástico de la demanda.
+
+</details>
+:::
+
+## Referencias
+
+- Material oficial del curso: `material_estudio/Capítulo 10 - Los costes (2).pdf`.
+- Material oficial del curso: `material_estudio/Capítulo 11 - La competencia perfecta (2).pdf`.
+- Material oficial del curso: `material_estudio/Capítulo 12 - El monopolio (2).pdf`.
+- Material oficial del curso: `material_estudio/Control 4 P2013.pdf`.
+- Material oficial del curso: `material_estudio/Control 4 P2022.pdf`.
+- Material oficial del curso: `material_estudio/Repaso_Control_4.pdf`.
+
+```{=html}
+<script src="scripts/costos-interactivo.js"></script>
+<script src="scripts/monopolio-interactivo.js"></script>
+```

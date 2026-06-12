@@ -1,0 +1,247 @@
+---
+title: "Aspectos Teóricos"
+description: "Conceptos esenciales para entender costos, competencia perfecta y monopolio."
+---
+
+::: {.micro-hero}
+::: {.micro-eyebrow}
+Costos y estructuras de mercado
+:::
+
+# Aspectos Teóricos
+
+Base conceptual para ordenar la decisión de producción de la firma, la competencia perfecta y el monopolio. El foco está en la intuición económica: comparar ingresos y costos relevantes sin perder de vista el horizonte temporal.
+:::
+
+## Objetivo
+
+Reconocer cómo una firma decide cuánto producir, cuándo operar y cómo cambia esa decisión según la estructura de mercado. La página resume las ideas usadas en los capítulos y evaluaciones del curso; los desarrollos algebraicos largos quedan en [Fundamentos matemáticos](fundamentos-matematicos.qmd).
+
+## Idea central
+
+La firma busca maximizar su [beneficio económico](glosario.qmd#beneficio-economico), definido como ingresos menos costos económicos. La regla general es marginal: aumentar la producción conviene mientras el ingreso adicional de vender una unidad sea mayor que el costo adicional de producirla.
+
+::: {.info-strip}
+La condición marginal ordena la decisión, pero no reemplaza las revisiones de corto y largo plazo: una firma puede producir con pérdidas en el corto plazo y, aun así, salir del mercado en el largo plazo.
+:::
+
+::: {.formula-grid}
+::: {.formula-box}
+<p class="formula-title">Beneficio económico</p>
+
+$$
+\pi(q)=IT(q)-CT(q)
+$$
+
+El beneficio económico incluye costos explícitos e implícitos. Si es cero, la firma cubre el costo de oportunidad de sus recursos; no significa que esté perdiendo dinero.
+:::
+
+::: {.formula-box}
+<p class="formula-title">Regla marginal base</p>
+
+$$
+IMg(q)=CMg(q)
+$$
+
+La forma concreta depende del mercado. En competencia perfecta $IMg=P$; en monopolio el ingreso marginal se calcula desde la demanda.
+:::
+:::
+
+## La firma y sus costos
+
+En el corto plazo, la firma distingue entre [costo fijo](glosario.qmd#costo-fijo) y [costo variable](glosario.qmd#costo-variable). El [costo total](glosario.qmd#costo-total) suma ambos:
+
+$$
+CT(q)=CF+CV(q)
+$$
+
+El [costo marginal](glosario.qmd#costo-marginal) mide cuánto aumenta el costo al producir una unidad adicional. Por eso guía la decisión de cantidad. En cambio, los costos medios ayudan a interpretar beneficios, pérdidas y cierre: el [costo variable medio](glosario.qmd#costo-variable-medio) es clave para el cierre de corto plazo, mientras que el [costo total medio](glosario.qmd#costo-total-medio) permite evaluar si la firma cubre todos sus costos económicos.
+
+## Competencia perfecta
+
+En [competencia perfecta](glosario.qmd#competencia-perfecta), muchas firmas venden un producto homogéneo y cada una toma el precio de mercado como dado. La [demanda de mercado](glosario.qmd#demanda-de-mercado) puede tener pendiente negativa, pero la [demanda enfrentada por una firma competitiva](glosario.qmd#demanda-firma-competitiva) es horizontal al precio vigente: si intenta cobrar más, pierde sus ventas.
+
+Como la firma puede vender unidades adicionales al mismo precio, su [ingreso marginal](glosario.qmd#ingreso-marginal) coincide con $P$. Si produce una cantidad interior, la condición es:
+
+$$
+P=CMg(q^*)
+$$
+
+Esta igualdad no basta para decidir si opera. En el corto plazo, la [condición de cierre](glosario.qmd#condicion-de-cierre) compara el precio con el mínimo costo variable medio:
+
+$$
+P<\min CVMe(q) \Rightarrow q^*=0
+$$
+
+Si $CVMe(q^*)\leq P<CTMe(q^*)$, la firma produce con beneficio económico negativo, porque al menos cubre sus costos variables y parte del costo fijo. En el largo plazo, la [entrada y salida](glosario.qmd#salida-de-largo-plazo) ajusta el número de firmas: beneficios económicos positivos atraen entrada y pérdidas persistentes inducen salida.
+
+## Monopolio
+
+Un [monopolio](glosario.qmd#monopolio) es un mercado abastecido por un único vendedor relevante de un bien sin sustitutos cercanos. A diferencia de la firma competitiva, el monopolista enfrenta la demanda de mercado. Para vender más, normalmente debe bajar el precio de todas las unidades vendidas; por eso, con demanda decreciente:
+
+$$
+IMg(Q)<P(Q)
+$$
+
+La cantidad monopólica se obtiene con:
+
+$$
+IMg(Q_m)=CMg(Q_m)
+$$
+
+Luego el precio $P_m$ se lee en la curva de demanda, no en la curva de ingreso marginal. El monopolio no maximiza donde $P=CMg$, salvo casos especiales. Además, no siempre tiene beneficios económicos positivos: si la demanda es baja o los costos son altos, puede obtener pérdidas.
+
+Con costos comparables, el monopolio tiende a producir menos y cobrar más que el resultado competitivo. Esa restricción de cantidad puede generar [pérdida irrecuperable de eficiencia](glosario.qmd#perdida-irrecuperable-de-eficiencia), porque quedan intercambios mutuamente beneficiosos sin realizarse.
+
+## Visualización comparativa
+
+```{=html}
+<div id="comparacion-perfecta-monopolio" class="market-compare-shell market-diagram-shell" aria-label="Comparación visual entre competencia perfecta y monopolio">
+  <div class="market-compare-header">
+    <p class="interactive-kicker">Visualización comparativa</p>
+    <h3>Dos reglas, dos lecturas del precio</h3>
+  </div>
+  <div class="market-panels">
+    <section class="market-panel" aria-labelledby="competencia-diagrama">
+      <h4 id="competencia-diagrama">Competencia perfecta</h4>
+      <p class="market-equation">La firma toma \(P\) como dado y produce donde \(P=CMg\).</p>
+      <svg class="market-diagram-svg" viewBox="0 0 320 230" role="img" aria-label="Precio horizontal intersecta el costo marginal en la cantidad competitiva">
+        <line class="market-axis" x1="45" y1="190" x2="285" y2="190"></line>
+        <line class="market-axis" x1="45" y1="190" x2="45" y2="22"></line>
+        <line class="market-guide" x1="45" y1="100" x2="274" y2="100"></line>
+        <line class="market-line-primary" x1="66" y1="176" x2="270" y2="46"></line>
+        <line class="market-guide" x1="185" y1="100" x2="185" y2="190"></line>
+        <circle class="market-point-primary" cx="185" cy="100" r="5"></circle>
+        <text x="52" y="91">P = IMg</text>
+        <text x="232" y="57">CMg</text>
+        <text x="176" y="210">q*</text>
+        <text x="286" y="207">q</text>
+        <text x="23" y="31">P</text>
+      </svg>
+      <p class="market-diagram-caption">La firma individual no mueve el precio; decide cantidad comparando precio y costo marginal.</p>
+    </section>
+    <section class="market-panel" aria-labelledby="monopolio-diagrama">
+      <h4 id="monopolio-diagrama">Monopolio</h4>
+      <p class="market-equation">Elige \(Q_m\) con \(IMg=CMg\) y cobra el precio indicado por la demanda.</p>
+      <svg class="market-diagram-svg" viewBox="0 0 320 230" role="img" aria-label="Ingreso marginal intersecta costo marginal, luego el precio se lee en la demanda">
+        <line class="market-axis" x1="45" y1="190" x2="285" y2="190"></line>
+        <line class="market-axis" x1="45" y1="190" x2="45" y2="22"></line>
+        <path class="market-loss-area" d="M130 84 L185 120 L130 120 Z"></path>
+        <line class="market-line-primary" x1="60" y1="40" x2="270" y2="175"></line>
+        <line class="market-line-muted" x1="60" y1="40" x2="190" y2="190"></line>
+        <line class="market-line-secondary" x1="45" y1="120" x2="270" y2="120"></line>
+        <line class="market-guide" x1="130" y1="84" x2="130" y2="190"></line>
+        <line class="market-guide" x1="45" y1="84" x2="130" y2="84"></line>
+        <line class="market-guide" x1="185" y1="120" x2="185" y2="190"></line>
+        <circle class="market-point-primary" cx="130" cy="84" r="5"></circle>
+        <circle class="market-point-secondary" cx="185" cy="120" r="5"></circle>
+        <text x="246" y="169">D</text>
+        <text x="184" y="181">IMg</text>
+        <text x="232" y="112">CMg</text>
+        <text x="48" y="77">Pm</text>
+        <text x="119" y="210">Qm</text>
+        <text x="175" y="210">Qc</text>
+        <text x="286" y="207">Q</text>
+        <text x="23" y="31">P</text>
+      </svg>
+      <p class="market-diagram-caption">La brecha \(Q_m&lt;Q_c\) representa la intuición de menor cantidad y mayor precio en el caso monopólico comparable.</p>
+    </section>
+  </div>
+  <p class="market-note">La figura es conceptual: resume las reglas del curso y no corresponde a un ejercicio numérico específico.</p>
+</div>
+```
+
+## Comparación rápida
+
+```{=html}
+<div class="comparison-table-wrap" role="region" aria-label="Tabla comparativa entre competencia perfecta y monopolio" tabindex="0">
+<table class="comparison-table">
+  <thead>
+    <tr>
+      <th scope="col">Aspecto</th>
+      <th scope="col">Competencia perfecta</th>
+      <th scope="col">Monopolio</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Número de firmas</th>
+      <td data-label="Competencia perfecta">Muchas firmas pequeñas frente al mercado.</td>
+      <td data-label="Monopolio">Un vendedor relevante.</td>
+    </tr>
+    <tr>
+      <th scope="row">Producto</th>
+      <td data-label="Competencia perfecta">Homogéneo bajo los supuestos del modelo.</td>
+      <td data-label="Monopolio">Sin sustitutos cercanos.</td>
+    </tr>
+    <tr>
+      <th scope="row">Precio</th>
+      <td data-label="Competencia perfecta">La firma toma \(P\) como dado.</td>
+      <td data-label="Monopolio">Elige cantidad y el precio sale de la demanda.</td>
+    </tr>
+    <tr>
+      <th scope="row">Demanda enfrentada</th>
+      <td data-label="Competencia perfecta">Horizontal para la firma individual; no es la demanda de mercado.</td>
+      <td data-label="Monopolio">Demanda de mercado.</td>
+    </tr>
+    <tr>
+      <th scope="row">Ingreso marginal</th>
+      <td data-label="Competencia perfecta">\(IMg=P\).</td>
+      <td data-label="Monopolio">Con demanda decreciente, \(IMg&lt;P\).</td>
+    </tr>
+    <tr>
+      <th scope="row">Regla de producción</th>
+      <td data-label="Competencia perfecta">Si opera, \(P=CMg\).</td>
+      <td data-label="Monopolio">\(IMg=CMg\), luego precio en demanda.</td>
+    </tr>
+    <tr>
+      <th scope="row">Corto plazo</th>
+      <td data-label="Competencia perfecta">Puede producir con pérdidas si cubre costos variables.</td>
+      <td data-label="Monopolio">También compara ingreso marginal y costo marginal; sus beneficios pueden ser positivos, cero o negativos.</td>
+    </tr>
+    <tr>
+      <th scope="row">Largo plazo</th>
+      <td data-label="Competencia perfecta">Con libre entrada y salida, el beneficio económico tiende a cero.</td>
+      <td data-label="Monopolio">Las <a href="glosario.html#barreras-de-entrada">barreras de entrada</a> pueden sostener beneficios económicos positivos, pero no los garantizan.</td>
+    </tr>
+    <tr>
+      <th scope="row">Eficiencia</th>
+      <td data-label="Competencia perfecta">Bajo supuestos ideales, agota las ganancias del intercambio.</td>
+      <td data-label="Monopolio">Puede generar pérdida irrecuperable de eficiencia al restringir cantidad.</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+```
+
+## Errores comunes
+
+::: {.warning-block}
+- Confundir [beneficio económico](glosario.qmd#beneficio-economico) con [beneficio contable](glosario.qmd#beneficio-contable): el primero descuenta costos de oportunidad.
+- Interpretar beneficio económico cero como pérdida. En realidad, la firma cubre su retorno normal.
+- Decir que una firma con pérdidas siempre debe cerrar. En el corto plazo debe revisar si cubre el costo variable medio.
+- Confundir cierre de corto plazo con salida de largo plazo: cerrar es producir $q=0$ temporalmente; salir implica abandonar el mercado.
+- Usar $P=CMg$ para monopolio. La regla monopólica es $IMg=CMg$.
+- Calcular el precio monopólico usando $IMg$. Después de obtener $Q_m$, el precio se lee en la demanda.
+- Confundir la demanda de mercado con la demanda enfrentada por una firma competitiva individual.
+- Afirmar que el monopolio siempre tiene beneficios positivos. Puede tenerlos si la demanda y las barreras lo permiten, pero no es automático.
+:::
+
+## Ideas clave
+
+- La decisión marginal compara ingreso adicional y costo adicional.
+- En competencia perfecta, la firma individual toma el precio como dado y por eso $IMg=P$.
+- La condición de cierre de corto plazo depende de $CVMe$, no de $CTMe$.
+- En monopolio, $IMg<P$ cuando la demanda tiene pendiente negativa; primero se elige $Q_m$ y luego se lee $P_m$ en la demanda.
+- La comparación entre $Q_m$ y $Q_c$ ayuda a entender la pérdida irrecuperable de eficiencia.
+
+## Referencias
+
+- Material oficial del curso: `material_estudio/Capítulo 10 - Los costes (2).pdf`, usado para conceptos de costos fijos, variables, medios y marginales.
+- Material oficial del curso: `material_estudio/Capítulo 11 - La competencia perfecta (2).pdf`, usado para precio-aceptación, condición $P=CMg$, cierre de corto plazo y ajuste de largo plazo por entrada y salida.
+- Material oficial del curso: `material_estudio/Capítulo 12 - El monopolio (2).pdf`, usado para demanda enfrentada por el monopolista, ingreso marginal, regla $IMg=CMg$ y eficiencia.
+- Material oficial del curso: `material_estudio/Control 4 P2013.pdf`, usado para reforzar errores conceptuales sobre monopolio y la regla $IMg=CMg$.
+- Material oficial del curso: `material_estudio/Control 4 P2022.pdf`, usado para reforzar cierre de corto plazo, competencia perfecta y equilibrio de largo plazo.
+- Material oficial del curso: `material_estudio/Repaso_Control_4.pdf`, usado para reforzar la regla marginal, la condición de cierre y la comparación entre competencia perfecta y monopolio.
+
+No se usaron fuentes externas.

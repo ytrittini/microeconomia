@@ -1,0 +1,85 @@
+---
+title: "Inicio"
+---
+
+::: {.micro-hero}
+::: {.micro-eyebrow}
+Introducción a la Microeconomía
+:::
+
+# Microeconomía
+
+Este sitio reúne los elementos centrales para estudiar la decisión de producción de la firma, la competencia perfecta y el monopolio. Está pensado como una herramienta de repaso rápido: ordena conceptos, fórmulas y ejercicios tipo control.
+
+::: {.hero-actions}
+[Comenzar estudio](aspectos-teoricos.qmd){.primary-action}
+[Revisar glosario](glosario.qmd){.secondary-action}
+:::
+:::
+
+## Resumen del sitio
+
+La web funciona como mapa de estudio para conectar tres niveles: la intuición económica, los procedimientos matemáticos y el vocabulario clave. En [Aspectos Teóricos](aspectos-teoricos.qmd) encontrarás las ideas principales sobre costos, producción y estructuras de mercado; en [Fundamentos matemáticos](fundamentos-matematicos.qmd), las herramientas para resolver ejercicios; y en el [Glosario](glosario.qmd), definiciones breves para precisar términos centrales.
+
+## Secciones principales
+
+::: {.micro-grid .cards-grid}
+::: {.study-card}
+### Aspectos Teóricos
+
+Intuiciones económicas sobre costos de la firma, maximización de beneficios y comparación entre mercados.
+
+[Entrar a teoría](aspectos-teoricos.qmd){.card-link}
+:::
+
+::: {.study-card}
+### Fundamentos matemáticos
+
+Procedimientos para derivar costos, resolver equilibrios y ordenar resultados de ejercicios.
+
+[Entrar a matemáticas](fundamentos-matematicos.qmd){.card-link}
+:::
+
+::: {.study-card}
+### Glosario
+
+Definiciones breves para repasar términos y notación con rapidez.
+
+[Abrir glosario](glosario.qmd){.card-link}
+:::
+:::
+
+::: {.callout-tip title="Conceptos que dominarás"}
+- Costos de la firma: costo fijo, costo variable, costo total, costo medio, costo marginal y costo variable medio.
+- Decisión de producción: maximización del beneficio económico, cantidad óptima y condición de cierre.
+- Competencia perfecta: precio-aceptación, oferta de la firma y equilibrio de corto y largo plazo.
+- Monopolio: demanda inversa, ingreso marginal, precio monopólico y pérdida irrecuperable de eficiencia.
+:::
+
+::: {.callout-note title="Ejercicios tipo control"}
+Practica especialmente problemas que pidan identificar funciones de costo, calcular costos medios y marginales, decidir si una firma produce o cierra, resolver equilibrio competitivo y comparar el resultado monopólico con el competitivo.
+:::
+
+## Ruta sugerida de estudio
+
+Usa el inicio como mapa rápido: entra a la sección que necesitas, vuelve al glosario cuando aparezca un término nuevo y deja los fundamentos matemáticos cerca para revisar herramientas puntuales.
+
+::: {.study-route}
+::: {.route-step}
+**1. Orientación teórica**
+
+Lee [Aspectos Teóricos](aspectos-teoricos.qmd) para entender la intuición detrás de la producción, los costos y las estructuras de mercado.
+:::
+
+::: {.route-step}
+**2. Herramientas matemáticas**
+
+Revisa [Fundamentos matemáticos](fundamentos-matematicos.qmd) para practicar derivadas, condiciones de óptimo y resolución de equilibrios.
+:::
+
+::: {.route-step}
+**3. Vocabulario**
+
+Usa el [Glosario](glosario.qmd) para precisar conceptos antes de intentar los ejercicios del material oficial.
+:::
+:::

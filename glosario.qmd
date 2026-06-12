@@ -1,0 +1,274 @@
+---
+title: "Glosario"
+description: "Definiciones breves y enlazables para estudiar costos, competencia perfecta y monopolio."
+---
+
+# Glosario
+
+::: {.info-strip}
+Usa este glosario como referencia rápida: cada término tiene un ancla estable que puede enlazarse desde otras páginas con el formato `[término](glosario.qmd#ancla)`. Las definiciones son breves por diseño y se ampliarán en etapas posteriores si el sitio lo requiere.
+:::
+
+::: {.glossary-card}
+
+## Barreras de entrada {#barreras-de-entrada}
+
+Condiciones legales, tecnológicas o económicas que dificultan la entrada de nuevas firmas a un mercado.
+
+**Uso en ejercicios:** ayudan a explicar por qué un monopolio puede mantenerse como único oferente relevante.
+
+**Cuidado:** que existan barreras no implica automáticamente beneficio económico positivo.
+
+:::
+
+::: {.glossary-card}
+
+## Beneficio contable {#beneficio-contable}
+
+Diferencia entre ingresos y costos explícitos registrados.
+
+**Uso en ejercicios:** sirve para distinguir resultados contables de decisiones económicas basadas en costos de oportunidad.
+
+**Cuidado:** no descuenta todos los costos implícitos, por lo que puede ser positivo aunque el beneficio económico sea cero o negativo.
+
+:::
+
+::: {.glossary-card}
+
+## Beneficio económico {#beneficio-economico}
+
+Diferencia entre ingreso total y costo total económico, incluyendo costos explícitos e implícitos: $\pi=IT-CT$.
+
+**Uso en ejercicios:** permite decidir si la firma cubre todos sus costos económicos y si conviene entrar, permanecer o salir en el largo plazo.
+
+**Cuidado:** beneficio económico cero no significa pérdida contable; significa que se cubre el costo de oportunidad.
+
+:::
+
+::: {.glossary-card}
+
+## Competencia perfecta {#competencia-perfecta}
+
+Estructura de mercado en la que las firmas son precio-aceptantes y venden un bien homogéneo.
+
+**Uso en ejercicios:** la firma competitiva que opera elige cantidad con $P=CMg(q^*)$ y luego verifica la condición de cierre.
+
+**Cuidado:** no confundas la demanda de mercado con la demanda horizontal que enfrenta una firma individual.
+
+:::
+
+::: {.glossary-card}
+
+## Condición de cierre {#condicion-de-cierre}
+
+Regla de corto plazo según la cual una firma competitiva cierra si el precio no cubre el mínimo costo variable medio.
+
+**Uso en ejercicios:** después de encontrar $q^*$, compara $P$ con $\min CVMe$ para decidir si la firma produce o cierra.
+
+**Cuidado:** no uses el costo total medio para decidir cierre de corto plazo; ese criterio corresponde a cubrir todos los costos económicos.
+
+:::
+
+::: {.glossary-card}
+
+## Costo fijo {#costo-fijo}
+
+Componente del costo total que no cambia con la cantidad producida en el corto plazo.
+
+**Uso en ejercicios:** se identifica como la parte constante de $CT(q)$ y no afecta el costo marginal.
+
+**Cuidado:** aunque la firma produzca cero, el costo fijo de corto plazo permanece.
+
+:::
+
+::: {.glossary-card}
+
+## Costo marginal {#costo-marginal}
+
+Variación del costo total ante una unidad adicional de producción; si $CT(q)$ es derivable, $CMg(q)=dCT(q)/dq$.
+
+**Uso en ejercicios:** se iguala con el ingreso marginal para encontrar candidatos a cantidad óptima.
+
+**Cuidado:** no lo confundas con un costo medio; el costo marginal mide cambios, no costo por unidad promedio.
+
+:::
+
+::: {.glossary-card}
+
+## Costo total {#costo-total}
+
+Suma del costo fijo y el costo variable: $CT=CF+CV$.
+
+**Uso en ejercicios:** permite calcular beneficio económico y derivar el costo marginal cuando se expresa como función de $q$.
+
+**Cuidado:** no olvides separar la parte fija antes de calcular costos medios variables.
+
+:::
+
+::: {.glossary-card}
+
+## Costo total medio {#costo-total-medio}
+
+Costo total por unidad producida: $CTMe(q)=CT(q)/q$.
+
+**Uso en ejercicios:** se compara con el precio para evaluar beneficio o pérdida económica cuando la firma produce.
+
+**Cuidado:** no está definido para $q=0$ y no reemplaza la condición marginal de cantidad.
+
+:::
+
+::: {.glossary-card}
+
+## Costo variable {#costo-variable}
+
+Componente del costo total que depende del nivel de producción.
+
+**Uso en ejercicios:** se usa para obtener $CVMe$ y aplicar la condición de cierre de corto plazo.
+
+**Cuidado:** no incluyas costos fijos al calcular el costo variable medio.
+
+:::
+
+::: {.glossary-card}
+
+## Costo variable medio {#costo-variable-medio}
+
+Costo variable por unidad producida: $CVMe(q)=CV(q)/q$.
+
+**Uso en ejercicios:** su mínimo determina el precio por debajo del cual la firma competitiva cierra en el corto plazo.
+
+**Cuidado:** no confundas $CVMe$ con $CTMe$; el segundo incluye el costo fijo medio.
+
+:::
+
+::: {.glossary-card}
+
+## Costos {#costos}
+
+Conjunto de magnitudes asociadas a producir: costo fijo, costo variable, costo total, costos medios y costo marginal.
+
+**Uso en ejercicios:** ordenan la información necesaria para decidir producción, cierre, beneficio y comparación entre mercados.
+
+**Cuidado:** revisa siempre si el problema está en corto o largo plazo antes de aplicar una regla.
+
+:::
+
+::: {.glossary-card}
+
+## Demanda de mercado {#demanda-de-mercado}
+
+Relación entre el precio de un bien y la cantidad total demandada por todos los consumidores del mercado.
+
+**Uso en ejercicios:** se usa para calcular precio, ingreso total e ingreso marginal cuando la firma enfrenta todo el mercado.
+
+**Cuidado:** en competencia perfecta no es la misma curva que enfrenta una firma individual precio-aceptante.
+
+:::
+
+::: {.glossary-card}
+
+## Demanda enfrentada por la firma competitiva {#demanda-firma-competitiva}
+
+Demanda horizontal al precio de mercado para una firma precio-aceptante.
+
+**Uso en ejercicios:** permite justificar que, para la firma competitiva, vender una unidad adicional agrega un ingreso igual a $P$.
+
+**Cuidado:** si la firma intenta cobrar más que el precio de mercado, no conserva la misma cantidad vendida.
+
+:::
+
+::: {.glossary-card}
+
+## Demanda inversa {#demanda-inversa}
+
+Función que expresa el precio máximo que los consumidores están dispuestos a pagar por cada cantidad: $P=P(Q)$.
+
+**Uso en ejercicios:** permite obtener el ingreso total como $IT(Q)=P(Q)Q$ y luego calcular el ingreso marginal.
+
+**Cuidado:** no reemplaces el ingreso marginal por la demanda inversa en monopolio.
+
+:::
+
+::: {.glossary-card}
+
+## Excedente del productor {#excedente-del-productor}
+
+Diferencia entre lo que reciben los productores y el costo marginal de producir las unidades vendidas.
+
+**Uso en ejercicios:** suele calcularse como un área cuando la oferta o el costo marginal son lineales.
+
+**Cuidado:** no lo confundas con beneficio económico si hay costos fijos relevantes.
+
+:::
+
+::: {.glossary-card}
+
+## Ingreso marginal {#ingreso-marginal}
+
+Variación del ingreso total cuando se vende una unidad adicional; si $IT(Q)$ es derivable, $IMg(Q)=dIT(Q)/dQ$.
+
+**Uso en ejercicios:** se iguala con el costo marginal para encontrar la cantidad que maximiza beneficio.
+
+**Cuidado:** en monopolio con demanda decreciente, $IMg$ queda por debajo del precio.
+
+:::
+
+::: {.glossary-card}
+
+## Ingreso total {#ingreso-total}
+
+Monto que recibe la firma por vender su producción: $IT(q)=P(q)q$.
+
+**Uso en ejercicios:** se usa para calcular beneficio y derivar el ingreso marginal.
+
+**Cuidado:** si el precio depende de la cantidad, no trates $P$ como constante al derivar.
+
+:::
+
+::: {.glossary-card}
+
+## Monopolio {#monopolio}
+
+Estructura de mercado con un solo proveedor relevante de un bien sin sustitutos cercanos.
+
+**Uso en ejercicios:** el monopolista elige cantidad con $IMg(Q_m)=CMg(Q_m)$ y luego lee el precio en la demanda.
+
+**Cuidado:** no maximiza beneficio con $P=CMg$ salvo casos especiales.
+
+:::
+
+::: {.glossary-card}
+
+## Oferta de corto plazo {#oferta-de-corto-plazo}
+
+Para una firma competitiva, corresponde al tramo del costo marginal que está por encima del mínimo costo variable medio.
+
+**Uso en ejercicios:** permite construir la cantidad ofrecida por la firma para distintos precios de mercado.
+
+**Cuidado:** por debajo del mínimo $CVMe$, la cantidad ofrecida por la firma es cero.
+
+:::
+
+::: {.glossary-card}
+
+## Pérdida irrecuperable de eficiencia {#perdida-irrecuperable-de-eficiencia}
+
+Pérdida de excedente total causada por producir una cantidad menor que la eficiente.
+
+**Uso en ejercicios:** suele medirse como el área entre demanda y costo marginal para las unidades que dejan de producirse.
+
+**Cuidado:** no es lo mismo que la transferencia de excedente desde consumidores hacia productores.
+
+:::
+
+::: {.glossary-card}
+
+## Salida de largo plazo {#salida-de-largo-plazo}
+
+Decisión de abandonar un mercado cuando la firma no cubre el costo económico de permanecer operando.
+
+**Uso en ejercicios:** se relaciona con beneficios económicos negativos persistentes y con el ajuste del número de firmas.
+
+**Cuidado:** no la confundas con el cierre de corto plazo, donde algunos costos fijos siguen presentes.
+
+:::

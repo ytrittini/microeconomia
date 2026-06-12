@@ -1,0 +1,338 @@
+[
+  {
+    "objectID": "glosario.html",
+    "href": "glosario.html",
+    "title": "Glosario",
+    "section": "",
+    "text": "Usa este glosario como referencia rápida: cada término tiene un ancla estable que puede enlazarse desde otras páginas con el formato [término](glosario.qmd#ancla). Las definiciones son breves por diseño y se ampliarán en etapas posteriores si el sitio lo requiere.\n\n\n\nCondiciones legales, tecnológicas o económicas que dificultan la entrada de nuevas firmas a un mercado.\nUso en ejercicios: ayudan a explicar por qué un monopolio puede mantenerse como único oferente relevante.\nCuidado: que existan barreras no implica automáticamente beneficio económico positivo.\n\n\n\nDiferencia entre ingresos y costos explícitos registrados.\nUso en ejercicios: sirve para distinguir resultados contables de decisiones económicas basadas en costos de oportunidad.\nCuidado: no descuenta todos los costos implícitos, por lo que puede ser positivo aunque el beneficio económico sea cero o negativo.\n\n\n\nDiferencia entre ingreso total y costo total económico, incluyendo costos explícitos e implícitos: \\(\\pi=IT-CT\\).\nUso en ejercicios: permite decidir si la firma cubre todos sus costos económicos y si conviene entrar, permanecer o salir en el largo plazo.\nCuidado: beneficio económico cero no significa pérdida contable; significa que se cubre el costo de oportunidad.\n\n\n\nEstructura de mercado en la que las firmas son precio-aceptantes y venden un bien homogéneo.\nUso en ejercicios: la firma competitiva que opera elige cantidad con \\(P=CMg(q^*)\\) y luego verifica la condición de cierre.\nCuidado: no confundas la demanda de mercado con la demanda horizontal que enfrenta una firma individual.\n\n\n\nRegla de corto plazo según la cual una firma competitiva cierra si el precio no cubre el mínimo costo variable medio.\nUso en ejercicios: después de encontrar \\(q^*\\), compara \\(P\\) con \\(\\min CVMe\\) para decidir si la firma produce o cierra.\nCuidado: no uses el costo total medio para decidir cierre de corto plazo; ese criterio corresponde a cubrir todos los costos económicos.\n\n\n\nComponente del costo total que no cambia con la cantidad producida en el corto plazo.\nUso en ejercicios: se identifica como la parte constante de \\(CT(q)\\) y no afecta el costo marginal.\nCuidado: aunque la firma produzca cero, el costo fijo de corto plazo permanece.\n\n\n\nVariación del costo total ante una unidad adicional de producción; si \\(CT(q)\\) es derivable, \\(CMg(q)=dCT(q)/dq\\).\nUso en ejercicios: se iguala con el ingreso marginal para encontrar candidatos a cantidad óptima.\nCuidado: no lo confundas con un costo medio; el costo marginal mide cambios, no costo por unidad promedio.\n\n\n\nSuma del costo fijo y el costo variable: \\(CT=CF+CV\\).\nUso en ejercicios: permite calcular beneficio económico y derivar el costo marginal cuando se expresa como función de \\(q\\).\nCuidado: no olvides separar la parte fija antes de calcular costos medios variables.\n\n\n\nCosto total por unidad producida: \\(CTMe(q)=CT(q)/q\\).\nUso en ejercicios: se compara con el precio para evaluar beneficio o pérdida económica cuando la firma produce.\nCuidado: no está definido para \\(q=0\\) y no reemplaza la condición marginal de cantidad.\n\n\n\nComponente del costo total que depende del nivel de producción.\nUso en ejercicios: se usa para obtener \\(CVMe\\) y aplicar la condición de cierre de corto plazo.\nCuidado: no incluyas costos fijos al calcular el costo variable medio.\n\n\n\nCosto variable por unidad producida: \\(CVMe(q)=CV(q)/q\\).\nUso en ejercicios: su mínimo determina el precio por debajo del cual la firma competitiva cierra en el corto plazo.\nCuidado: no confundas \\(CVMe\\) con \\(CTMe\\); el segundo incluye el costo fijo medio.\n\n\n\nConjunto de magnitudes asociadas a producir: costo fijo, costo variable, costo total, costos medios y costo marginal.\nUso en ejercicios: ordenan la información necesaria para decidir producción, cierre, beneficio y comparación entre mercados.\nCuidado: revisa siempre si el problema está en corto o largo plazo antes de aplicar una regla.\n\n\n\nRelación entre el precio de un bien y la cantidad total demandada por todos los consumidores del mercado.\nUso en ejercicios: se usa para calcular precio, ingreso total e ingreso marginal cuando la firma enfrenta todo el mercado.\nCuidado: en competencia perfecta no es la misma curva que enfrenta una firma individual precio-aceptante.\n\n\n\nDemanda horizontal al precio de mercado para una firma precio-aceptante.\nUso en ejercicios: permite justificar que, para la firma competitiva, vender una unidad adicional agrega un ingreso igual a \\(P\\).\nCuidado: si la firma intenta cobrar más que el precio de mercado, no conserva la misma cantidad vendida.\n\n\n\nFunción que expresa el precio máximo que los consumidores están dispuestos a pagar por cada cantidad: \\(P=P(Q)\\).\nUso en ejercicios: permite obtener el ingreso total como \\(IT(Q)=P(Q)Q\\) y luego calcular el ingreso marginal.\nCuidado: no reemplaces el ingreso marginal por la demanda inversa en monopolio.\n\n\n\nDiferencia entre lo que reciben los productores y el costo marginal de producir las unidades vendidas.\nUso en ejercicios: suele calcularse como un área cuando la oferta o el costo marginal son lineales.\nCuidado: no lo confundas con beneficio económico si hay costos fijos relevantes.\n\n\n\nVariación del ingreso total cuando se vende una unidad adicional; si \\(IT(Q)\\) es derivable, \\(IMg(Q)=dIT(Q)/dQ\\).\nUso en ejercicios: se iguala con el costo marginal para encontrar la cantidad que maximiza beneficio.\nCuidado: en monopolio con demanda decreciente, \\(IMg\\) queda por debajo del precio.\n\n\n\nMonto que recibe la firma por vender su producción: \\(IT(q)=P(q)q\\).\nUso en ejercicios: se usa para calcular beneficio y derivar el ingreso marginal.\nCuidado: si el precio depende de la cantidad, no trates \\(P\\) como constante al derivar.\n\n\n\nEstructura de mercado con un solo proveedor relevante de un bien sin sustitutos cercanos.\nUso en ejercicios: el monopolista elige cantidad con \\(IMg(Q_m)=CMg(Q_m)\\) y luego lee el precio en la demanda.\nCuidado: no maximiza beneficio con \\(P=CMg\\) salvo casos especiales.\n\n\n\nPara una firma competitiva, corresponde al tramo del costo marginal que está por encima del mínimo costo variable medio.\nUso en ejercicios: permite construir la cantidad ofrecida por la firma para distintos precios de mercado.\nCuidado: por debajo del mínimo \\(CVMe\\), la cantidad ofrecida por la firma es cero.\n\n\n\nPérdida de excedente total causada por producir una cantidad menor que la eficiente.\nUso en ejercicios: suele medirse como el área entre demanda y costo marginal para las unidades que dejan de producirse.\nCuidado: no es lo mismo que la transferencia de excedente desde consumidores hacia productores.\n\n\n\nDecisión de abandonar un mercado cuando la firma no cubre el costo económico de permanecer operando.\nUso en ejercicios: se relaciona con beneficios económicos negativos persistentes y con el ajuste del número de firmas.\nCuidado: no la confundas con el cierre de corto plazo, donde algunos costos fijos siguen presentes."
+  },
+  {
+    "objectID": "glosario.html#barreras-de-entrada",
+    "href": "glosario.html#barreras-de-entrada",
+    "title": "Glosario",
+    "section": "",
+    "text": "Condiciones legales, tecnológicas o económicas que dificultan la entrada de nuevas firmas a un mercado.\nUso en ejercicios: ayudan a explicar por qué un monopolio puede mantenerse como único oferente relevante.\nCuidado: que existan barreras no implica automáticamente beneficio económico positivo."
+  },
+  {
+    "objectID": "glosario.html#beneficio-contable",
+    "href": "glosario.html#beneficio-contable",
+    "title": "Glosario",
+    "section": "",
+    "text": "Diferencia entre ingresos y costos explícitos registrados.\nUso en ejercicios: sirve para distinguir resultados contables de decisiones económicas basadas en costos de oportunidad.\nCuidado: no descuenta todos los costos implícitos, por lo que puede ser positivo aunque el beneficio económico sea cero o negativo."
+  },
+  {
+    "objectID": "glosario.html#beneficio-economico",
+    "href": "glosario.html#beneficio-economico",
+    "title": "Glosario",
+    "section": "",
+    "text": "Diferencia entre ingreso total y costo total económico, incluyendo costos explícitos e implícitos: \\(\\pi=IT-CT\\).\nUso en ejercicios: permite decidir si la firma cubre todos sus costos económicos y si conviene entrar, permanecer o salir en el largo plazo.\nCuidado: beneficio económico cero no significa pérdida contable; significa que se cubre el costo de oportunidad."
+  },
+  {
+    "objectID": "glosario.html#competencia-perfecta",
+    "href": "glosario.html#competencia-perfecta",
+    "title": "Glosario",
+    "section": "",
+    "text": "Estructura de mercado en la que las firmas son precio-aceptantes y venden un bien homogéneo.\nUso en ejercicios: la firma competitiva que opera elige cantidad con \\(P=CMg(q^*)\\) y luego verifica la condición de cierre.\nCuidado: no confundas la demanda de mercado con la demanda horizontal que enfrenta una firma individual."
+  },
+  {
+    "objectID": "glosario.html#condicion-de-cierre",
+    "href": "glosario.html#condicion-de-cierre",
+    "title": "Glosario",
+    "section": "",
+    "text": "Regla de corto plazo según la cual una firma competitiva cierra si el precio no cubre el mínimo costo variable medio.\nUso en ejercicios: después de encontrar \\(q^*\\), compara \\(P\\) con \\(\\min CVMe\\) para decidir si la firma produce o cierra.\nCuidado: no uses el costo total medio para decidir cierre de corto plazo; ese criterio corresponde a cubrir todos los costos económicos."
+  },
+  {
+    "objectID": "glosario.html#costo-fijo",
+    "href": "glosario.html#costo-fijo",
+    "title": "Glosario",
+    "section": "",
+    "text": "Componente del costo total que no cambia con la cantidad producida en el corto plazo.\nUso en ejercicios: se identifica como la parte constante de \\(CT(q)\\) y no afecta el costo marginal.\nCuidado: aunque la firma produzca cero, el costo fijo de corto plazo permanece."
+  },
+  {
+    "objectID": "glosario.html#costo-marginal",
+    "href": "glosario.html#costo-marginal",
+    "title": "Glosario",
+    "section": "",
+    "text": "Variación del costo total ante una unidad adicional de producción; si \\(CT(q)\\) es derivable, \\(CMg(q)=dCT(q)/dq\\).\nUso en ejercicios: se iguala con el ingreso marginal para encontrar candidatos a cantidad óptima.\nCuidado: no lo confundas con un costo medio; el costo marginal mide cambios, no costo por unidad promedio."
+  },
+  {
+    "objectID": "glosario.html#costo-total",
+    "href": "glosario.html#costo-total",
+    "title": "Glosario",
+    "section": "",
+    "text": "Suma del costo fijo y el costo variable: \\(CT=CF+CV\\).\nUso en ejercicios: permite calcular beneficio económico y derivar el costo marginal cuando se expresa como función de \\(q\\).\nCuidado: no olvides separar la parte fija antes de calcular costos medios variables."
+  },
+  {
+    "objectID": "glosario.html#costo-total-medio",
+    "href": "glosario.html#costo-total-medio",
+    "title": "Glosario",
+    "section": "",
+    "text": "Costo total por unidad producida: \\(CTMe(q)=CT(q)/q\\).\nUso en ejercicios: se compara con el precio para evaluar beneficio o pérdida económica cuando la firma produce.\nCuidado: no está definido para \\(q=0\\) y no reemplaza la condición marginal de cantidad."
+  },
+  {
+    "objectID": "glosario.html#costo-variable",
+    "href": "glosario.html#costo-variable",
+    "title": "Glosario",
+    "section": "",
+    "text": "Componente del costo total que depende del nivel de producción.\nUso en ejercicios: se usa para obtener \\(CVMe\\) y aplicar la condición de cierre de corto plazo.\nCuidado: no incluyas costos fijos al calcular el costo variable medio."
+  },
+  {
+    "objectID": "glosario.html#costo-variable-medio",
+    "href": "glosario.html#costo-variable-medio",
+    "title": "Glosario",
+    "section": "",
+    "text": "Costo variable por unidad producida: \\(CVMe(q)=CV(q)/q\\).\nUso en ejercicios: su mínimo determina el precio por debajo del cual la firma competitiva cierra en el corto plazo.\nCuidado: no confundas \\(CVMe\\) con \\(CTMe\\); el segundo incluye el costo fijo medio."
+  },
+  {
+    "objectID": "glosario.html#costos",
+    "href": "glosario.html#costos",
+    "title": "Glosario",
+    "section": "",
+    "text": "Conjunto de magnitudes asociadas a producir: costo fijo, costo variable, costo total, costos medios y costo marginal.\nUso en ejercicios: ordenan la información necesaria para decidir producción, cierre, beneficio y comparación entre mercados.\nCuidado: revisa siempre si el problema está en corto o largo plazo antes de aplicar una regla."
+  },
+  {
+    "objectID": "glosario.html#demanda-de-mercado",
+    "href": "glosario.html#demanda-de-mercado",
+    "title": "Glosario",
+    "section": "",
+    "text": "Relación entre el precio de un bien y la cantidad total demandada por todos los consumidores del mercado.\nUso en ejercicios: se usa para calcular precio, ingreso total e ingreso marginal cuando la firma enfrenta todo el mercado.\nCuidado: en competencia perfecta no es la misma curva que enfrenta una firma individual precio-aceptante."
+  },
+  {
+    "objectID": "glosario.html#demanda-firma-competitiva",
+    "href": "glosario.html#demanda-firma-competitiva",
+    "title": "Glosario",
+    "section": "",
+    "text": "Demanda horizontal al precio de mercado para una firma precio-aceptante.\nUso en ejercicios: permite justificar que, para la firma competitiva, vender una unidad adicional agrega un ingreso igual a \\(P\\).\nCuidado: si la firma intenta cobrar más que el precio de mercado, no conserva la misma cantidad vendida."
+  },
+  {
+    "objectID": "glosario.html#demanda-inversa",
+    "href": "glosario.html#demanda-inversa",
+    "title": "Glosario",
+    "section": "",
+    "text": "Función que expresa el precio máximo que los consumidores están dispuestos a pagar por cada cantidad: \\(P=P(Q)\\).\nUso en ejercicios: permite obtener el ingreso total como \\(IT(Q)=P(Q)Q\\) y luego calcular el ingreso marginal.\nCuidado: no reemplaces el ingreso marginal por la demanda inversa en monopolio."
+  },
+  {
+    "objectID": "glosario.html#excedente-del-productor",
+    "href": "glosario.html#excedente-del-productor",
+    "title": "Glosario",
+    "section": "",
+    "text": "Diferencia entre lo que reciben los productores y el costo marginal de producir las unidades vendidas.\nUso en ejercicios: suele calcularse como un área cuando la oferta o el costo marginal son lineales.\nCuidado: no lo confundas con beneficio económico si hay costos fijos relevantes."
+  },
+  {
+    "objectID": "glosario.html#ingreso-marginal",
+    "href": "glosario.html#ingreso-marginal",
+    "title": "Glosario",
+    "section": "",
+    "text": "Variación del ingreso total cuando se vende una unidad adicional; si \\(IT(Q)\\) es derivable, \\(IMg(Q)=dIT(Q)/dQ\\).\nUso en ejercicios: se iguala con el costo marginal para encontrar la cantidad que maximiza beneficio.\nCuidado: en monopolio con demanda decreciente, \\(IMg\\) queda por debajo del precio."
+  },
+  {
+    "objectID": "glosario.html#ingreso-total",
+    "href": "glosario.html#ingreso-total",
+    "title": "Glosario",
+    "section": "",
+    "text": "Monto que recibe la firma por vender su producción: \\(IT(q)=P(q)q\\).\nUso en ejercicios: se usa para calcular beneficio y derivar el ingreso marginal.\nCuidado: si el precio depende de la cantidad, no trates \\(P\\) como constante al derivar."
+  },
+  {
+    "objectID": "glosario.html#monopolio",
+    "href": "glosario.html#monopolio",
+    "title": "Glosario",
+    "section": "",
+    "text": "Estructura de mercado con un solo proveedor relevante de un bien sin sustitutos cercanos.\nUso en ejercicios: el monopolista elige cantidad con \\(IMg(Q_m)=CMg(Q_m)\\) y luego lee el precio en la demanda.\nCuidado: no maximiza beneficio con \\(P=CMg\\) salvo casos especiales."
+  },
+  {
+    "objectID": "glosario.html#oferta-de-corto-plazo",
+    "href": "glosario.html#oferta-de-corto-plazo",
+    "title": "Glosario",
+    "section": "",
+    "text": "Para una firma competitiva, corresponde al tramo del costo marginal que está por encima del mínimo costo variable medio.\nUso en ejercicios: permite construir la cantidad ofrecida por la firma para distintos precios de mercado.\nCuidado: por debajo del mínimo \\(CVMe\\), la cantidad ofrecida por la firma es cero."
+  },
+  {
+    "objectID": "glosario.html#perdida-irrecuperable-de-eficiencia",
+    "href": "glosario.html#perdida-irrecuperable-de-eficiencia",
+    "title": "Glosario",
+    "section": "",
+    "text": "Pérdida de excedente total causada por producir una cantidad menor que la eficiente.\nUso en ejercicios: suele medirse como el área entre demanda y costo marginal para las unidades que dejan de producirse.\nCuidado: no es lo mismo que la transferencia de excedente desde consumidores hacia productores."
+  },
+  {
+    "objectID": "glosario.html#salida-de-largo-plazo",
+    "href": "glosario.html#salida-de-largo-plazo",
+    "title": "Glosario",
+    "section": "",
+    "text": "Decisión de abandonar un mercado cuando la firma no cubre el costo económico de permanecer operando.\nUso en ejercicios: se relaciona con beneficios económicos negativos persistentes y con el ajuste del número de firmas.\nCuidado: no la confundas con el cierre de corto plazo, donde algunos costos fijos siguen presentes."
+  },
+  {
+    "objectID": "aspectos-teoricos.html",
+    "href": "aspectos-teoricos.html",
+    "title": "Aspectos Teóricos",
+    "section": "",
+    "text": "Costos y estructuras de mercado\n\n\n\nBase conceptual para ordenar la decisión de producción de la firma, la competencia perfecta y el monopolio. El foco está en la intuición económica: comparar ingresos y costos relevantes sin perder de vista el horizonte temporal."
+  },
+  {
+    "objectID": "aspectos-teoricos.html#objetivo",
+    "href": "aspectos-teoricos.html#objetivo",
+    "title": "Aspectos Teóricos",
+    "section": "Objetivo",
+    "text": "Objetivo\nReconocer cómo una firma decide cuánto producir, cuándo operar y cómo cambia esa decisión según la estructura de mercado. La página resume las ideas usadas en los capítulos y evaluaciones del curso; los desarrollos algebraicos largos quedan en Fundamentos matemáticos."
+  },
+  {
+    "objectID": "aspectos-teoricos.html#idea-central",
+    "href": "aspectos-teoricos.html#idea-central",
+    "title": "Aspectos Teóricos",
+    "section": "Idea central",
+    "text": "Idea central\nLa firma busca maximizar su beneficio económico, definido como ingresos menos costos económicos. La regla general es marginal: aumentar la producción conviene mientras el ingreso adicional de vender una unidad sea mayor que el costo adicional de producirla.\n\nLa condición marginal ordena la decisión, pero no reemplaza las revisiones de corto y largo plazo: una firma puede producir con pérdidas en el corto plazo y, aun así, salir del mercado en el largo plazo.\n\n\n\n\nBeneficio económico\n\n\\[\n\\pi(q)=IT(q)-CT(q)\n\\]\nEl beneficio económico incluye costos explícitos e implícitos. Si es cero, la firma cubre el costo de oportunidad de sus recursos; no significa que esté perdiendo dinero.\n\n\n\nRegla marginal base\n\n\\[\nIMg(q)=CMg(q)\n\\]\nLa forma concreta depende del mercado. En competencia perfecta \\(IMg=P\\); en monopolio el ingreso marginal se calcula desde la demanda."
+  },
+  {
+    "objectID": "aspectos-teoricos.html#la-firma-y-sus-costos",
+    "href": "aspectos-teoricos.html#la-firma-y-sus-costos",
+    "title": "Aspectos Teóricos",
+    "section": "La firma y sus costos",
+    "text": "La firma y sus costos\nEn el corto plazo, la firma distingue entre costo fijo y costo variable. El costo total suma ambos:\n\\[\nCT(q)=CF+CV(q)\n\\]\nEl costo marginal mide cuánto aumenta el costo al producir una unidad adicional. Por eso guía la decisión de cantidad. En cambio, los costos medios ayudan a interpretar beneficios, pérdidas y cierre: el costo variable medio es clave para el cierre de corto plazo, mientras que el costo total medio permite evaluar si la firma cubre todos sus costos económicos."
+  },
+  {
+    "objectID": "aspectos-teoricos.html#competencia-perfecta",
+    "href": "aspectos-teoricos.html#competencia-perfecta",
+    "title": "Aspectos Teóricos",
+    "section": "Competencia perfecta",
+    "text": "Competencia perfecta\nEn competencia perfecta, muchas firmas venden un producto homogéneo y cada una toma el precio de mercado como dado. La demanda de mercado puede tener pendiente negativa, pero la demanda enfrentada por una firma competitiva es horizontal al precio vigente: si intenta cobrar más, pierde sus ventas.\nComo la firma puede vender unidades adicionales al mismo precio, su ingreso marginal coincide con \\(P\\). Si produce una cantidad interior, la condición es:\n\\[\nP=CMg(q^*)\n\\]\nEsta igualdad no basta para decidir si opera. En el corto plazo, la condición de cierre compara el precio con el mínimo costo variable medio:\n\\[\nP&lt;\\min CVMe(q) \\Rightarrow q^*=0\n\\]\nSi \\(CVMe(q^*)\\leq P&lt;CTMe(q^*)\\), la firma produce con beneficio económico negativo, porque al menos cubre sus costos variables y parte del costo fijo. En el largo plazo, la entrada y salida ajusta el número de firmas: beneficios económicos positivos atraen entrada y pérdidas persistentes inducen salida."
+  },
+  {
+    "objectID": "aspectos-teoricos.html#monopolio",
+    "href": "aspectos-teoricos.html#monopolio",
+    "title": "Aspectos Teóricos",
+    "section": "Monopolio",
+    "text": "Monopolio\nUn monopolio es un mercado abastecido por un único vendedor relevante de un bien sin sustitutos cercanos. A diferencia de la firma competitiva, el monopolista enfrenta la demanda de mercado. Para vender más, normalmente debe bajar el precio de todas las unidades vendidas; por eso, con demanda decreciente:\n\\[\nIMg(Q)&lt;P(Q)\n\\]\nLa cantidad monopólica se obtiene con:\n\\[\nIMg(Q_m)=CMg(Q_m)\n\\]\nLuego el precio \\(P_m\\) se lee en la curva de demanda, no en la curva de ingreso marginal. El monopolio no maximiza donde \\(P=CMg\\), salvo casos especiales. Además, no siempre tiene beneficios económicos positivos: si la demanda es baja o los costos son altos, puede obtener pérdidas.\nCon costos comparables, el monopolio tiende a producir menos y cobrar más que el resultado competitivo. Esa restricción de cantidad puede generar pérdida irrecuperable de eficiencia, porque quedan intercambios mutuamente beneficiosos sin realizarse."
+  },
+  {
+    "objectID": "aspectos-teoricos.html#visualización-comparativa",
+    "href": "aspectos-teoricos.html#visualización-comparativa",
+    "title": "Aspectos Teóricos",
+    "section": "Visualización comparativa",
+    "text": "Visualización comparativa\n\n  \n    Visualización comparativa\n    Dos reglas, dos lecturas del precio\n  \n  \n    \n      Competencia perfecta\n      La firma toma \\(P\\) como dado y produce donde \\(P=CMg\\).\n      \n        \n        \n        \n        \n        \n        \n        P = IMg\n        CMg\n        q*\n        q\n        P\n      \n      La firma individual no mueve el precio; decide cantidad comparando precio y costo marginal.\n    \n    \n      Monopolio\n      Elige \\(Q_m\\) con \\(IMg=CMg\\) y cobra el precio indicado por la demanda.\n      \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        D\n        IMg\n        CMg\n        Pm\n        Qm\n        Qc\n        Q\n        P\n      \n      La brecha \\(Q_m&lt;Q_c\\) representa la intuición de menor cantidad y mayor precio en el caso monopólico comparable.\n    \n  \n  La figura es conceptual: resume las reglas del curso y no corresponde a un ejercicio numérico específico."
+  },
+  {
+    "objectID": "aspectos-teoricos.html#comparación-rápida",
+    "href": "aspectos-teoricos.html#comparación-rápida",
+    "title": "Aspectos Teóricos",
+    "section": "Comparación rápida",
+    "text": "Comparación rápida\n\n\n\n\n\nAspecto\nCompetencia perfecta\nMonopolio\n\n\n\n\nNúmero de firmas\nMuchas firmas pequeñas frente al mercado.\nUn vendedor relevante.\n\n\nProducto\nHomogéneo bajo los supuestos del modelo.\nSin sustitutos cercanos.\n\n\nPrecio\nLa firma toma \\(P\\) como dado.\nElige cantidad y el precio sale de la demanda.\n\n\nDemanda enfrentada\nHorizontal para la firma individual; no es la demanda de mercado.\nDemanda de mercado.\n\n\nIngreso marginal\n\\(IMg=P\\).\nCon demanda decreciente, \\(IMg&lt;P\\).\n\n\nRegla de producción\nSi opera, \\(P=CMg\\).\n\\(IMg=CMg\\), luego precio en demanda.\n\n\nCorto plazo\nPuede producir con pérdidas si cubre costos variables.\nTambién compara ingreso marginal y costo marginal; sus beneficios pueden ser positivos, cero o negativos.\n\n\nLargo plazo\nCon libre entrada y salida, el beneficio económico tiende a cero.\nLas barreras de entrada pueden sostener beneficios económicos positivos, pero no los garantizan.\n\n\nEficiencia\nBajo supuestos ideales, agota las ganancias del intercambio.\nPuede generar pérdida irrecuperable de eficiencia al restringir cantidad."
+  },
+  {
+    "objectID": "aspectos-teoricos.html#errores-comunes",
+    "href": "aspectos-teoricos.html#errores-comunes",
+    "title": "Aspectos Teóricos",
+    "section": "Errores comunes",
+    "text": "Errores comunes\n\n\nConfundir beneficio económico con beneficio contable: el primero descuenta costos de oportunidad.\nInterpretar beneficio económico cero como pérdida. En realidad, la firma cubre su retorno normal.\nDecir que una firma con pérdidas siempre debe cerrar. En el corto plazo debe revisar si cubre el costo variable medio.\nConfundir cierre de corto plazo con salida de largo plazo: cerrar es producir \\(q=0\\) temporalmente; salir implica abandonar el mercado.\nUsar \\(P=CMg\\) para monopolio. La regla monopólica es \\(IMg=CMg\\).\nCalcular el precio monopólico usando \\(IMg\\). Después de obtener \\(Q_m\\), el precio se lee en la demanda.\nConfundir la demanda de mercado con la demanda enfrentada por una firma competitiva individual.\nAfirmar que el monopolio siempre tiene beneficios positivos. Puede tenerlos si la demanda y las barreras lo permiten, pero no es automático."
+  },
+  {
+    "objectID": "aspectos-teoricos.html#ideas-clave",
+    "href": "aspectos-teoricos.html#ideas-clave",
+    "title": "Aspectos Teóricos",
+    "section": "Ideas clave",
+    "text": "Ideas clave\n\nLa decisión marginal compara ingreso adicional y costo adicional.\nEn competencia perfecta, la firma individual toma el precio como dado y por eso \\(IMg=P\\).\nLa condición de cierre de corto plazo depende de \\(CVMe\\), no de \\(CTMe\\).\nEn monopolio, \\(IMg&lt;P\\) cuando la demanda tiene pendiente negativa; primero se elige \\(Q_m\\) y luego se lee \\(P_m\\) en la demanda.\nLa comparación entre \\(Q_m\\) y \\(Q_c\\) ayuda a entender la pérdida irrecuperable de eficiencia."
+  },
+  {
+    "objectID": "aspectos-teoricos.html#referencias",
+    "href": "aspectos-teoricos.html#referencias",
+    "title": "Aspectos Teóricos",
+    "section": "Referencias",
+    "text": "Referencias\n\nMaterial oficial del curso: material_estudio/Capítulo 10 - Los costes (2).pdf, usado para conceptos de costos fijos, variables, medios y marginales.\nMaterial oficial del curso: material_estudio/Capítulo 11 - La competencia perfecta (2).pdf, usado para precio-aceptación, condición \\(P=CMg\\), cierre de corto plazo y ajuste de largo plazo por entrada y salida.\nMaterial oficial del curso: material_estudio/Capítulo 12 - El monopolio (2).pdf, usado para demanda enfrentada por el monopolista, ingreso marginal, regla \\(IMg=CMg\\) y eficiencia.\nMaterial oficial del curso: material_estudio/Control 4 P2013.pdf, usado para reforzar errores conceptuales sobre monopolio y la regla \\(IMg=CMg\\).\nMaterial oficial del curso: material_estudio/Control 4 P2022.pdf, usado para reforzar cierre de corto plazo, competencia perfecta y equilibrio de largo plazo.\nMaterial oficial del curso: material_estudio/Repaso_Control_4.pdf, usado para reforzar la regla marginal, la condición de cierre y la comparación entre competencia perfecta y monopolio.\n\nNo se usaron fuentes externas."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Inicio",
+    "section": "",
+    "text": "Introducción a la Microeconomía\n\n\n\nEste sitio reúne los elementos centrales para estudiar la decisión de producción de la firma, la competencia perfecta y el monopolio. Está pensado como una herramienta de repaso rápido: ordena conceptos, fórmulas y ejercicios tipo control.\n\nComenzar estudio Revisar glosario"
+  },
+  {
+    "objectID": "index.html#resumen-del-sitio",
+    "href": "index.html#resumen-del-sitio",
+    "title": "Inicio",
+    "section": "Resumen del sitio",
+    "text": "Resumen del sitio\nLa web funciona como mapa de estudio para conectar tres niveles: la intuición económica, los procedimientos matemáticos y el vocabulario clave. En Aspectos Teóricos encontrarás las ideas principales sobre costos, producción y estructuras de mercado; en Fundamentos matemáticos, las herramientas para resolver ejercicios; y en el Glosario, definiciones breves para precisar términos centrales."
+  },
+  {
+    "objectID": "index.html#secciones-principales",
+    "href": "index.html#secciones-principales",
+    "title": "Inicio",
+    "section": "Secciones principales",
+    "text": "Secciones principales\n\n\nAspectos Teóricos\nIntuiciones económicas sobre costos de la firma, maximización de beneficios y comparación entre mercados.\nEntrar a teoría\n\n\nFundamentos matemáticos\nProcedimientos para derivar costos, resolver equilibrios y ordenar resultados de ejercicios.\nEntrar a matemáticas\n\n\nGlosario\nDefiniciones breves para repasar términos y notación con rapidez.\nAbrir glosario\n\n\n\n\n\n\n\n\nTipConceptos que dominarás\n\n\n\n\nCostos de la firma: costo fijo, costo variable, costo total, costo medio, costo marginal y costo variable medio.\nDecisión de producción: maximización del beneficio económico, cantidad óptima y condición de cierre.\nCompetencia perfecta: precio-aceptación, oferta de la firma y equilibrio de corto y largo plazo.\nMonopolio: demanda inversa, ingreso marginal, precio monopólico y pérdida irrecuperable de eficiencia.\n\n\n\n\n\n\n\n\n\nNotaEjercicios tipo control\n\n\n\nPractica especialmente problemas que pidan identificar funciones de costo, calcular costos medios y marginales, decidir si una firma produce o cierra, resolver equilibrio competitivo y comparar el resultado monopólico con el competitivo."
+  },
+  {
+    "objectID": "index.html#ruta-sugerida-de-estudio",
+    "href": "index.html#ruta-sugerida-de-estudio",
+    "title": "Inicio",
+    "section": "Ruta sugerida de estudio",
+    "text": "Ruta sugerida de estudio\nUsa el inicio como mapa rápido: entra a la sección que necesitas, vuelve al glosario cuando aparezca un término nuevo y deja los fundamentos matemáticos cerca para revisar herramientas puntuales.\n\n\n1. Orientación teórica\nLee Aspectos Teóricos para entender la intuición detrás de la producción, los costos y las estructuras de mercado.\n\n\n2. Herramientas matemáticas\nRevisa Fundamentos matemáticos para practicar derivadas, condiciones de óptimo y resolución de equilibrios.\n\n\n3. Vocabulario\nUsa el Glosario para precisar conceptos antes de intentar los ejercicios del material oficial."
+  },
+  {
+    "objectID": "fundamentos-matematicos.html",
+    "href": "fundamentos-matematicos.html",
+    "title": "Fundamentos matemáticos",
+    "section": "",
+    "text": "Esta página reúne las herramientas algebraicas básicas para resolver ejercicios de costos, competencia perfecta y monopolio. El foco está en identificar funciones, derivar costos marginales, aplicar condiciones de óptimo y comparar resultados competitivos con resultados monopólicos.\n\nLas respuestas de ejercicios quedan ocultas para permitir práctica previa y revisión posterior del desarrollo."
+  },
+  {
+    "objectID": "fundamentos-matematicos.html#objetivo",
+    "href": "fundamentos-matematicos.html#objetivo",
+    "title": "Fundamentos matemáticos",
+    "section": "",
+    "text": "Esta página reúne las herramientas algebraicas básicas para resolver ejercicios de costos, competencia perfecta y monopolio. El foco está en identificar funciones, derivar costos marginales, aplicar condiciones de óptimo y comparar resultados competitivos con resultados monopólicos.\n\nLas respuestas de ejercicios quedan ocultas para permitir práctica previa y revisión posterior del desarrollo."
+  },
+  {
+    "objectID": "fundamentos-matematicos.html#fórmulas-esenciales",
+    "href": "fundamentos-matematicos.html#fórmulas-esenciales",
+    "title": "Fundamentos matemáticos",
+    "section": "Fórmulas esenciales",
+    "text": "Fórmulas esenciales\n\n\n\nBeneficio económico\n\n\\[\n\\pi(q)=IT(q)-CT(q)\n\\]\nEn competencia perfecta, la firma toma el precio como dado:\n\\[\nIT(q)=Pq\n\\]\n\\[\n\\pi(q)=Pq-CT(q)\n\\]\n\n\n\nCostos de producción\n\n\\[\nCT(q)=CF+CV(q)\n\\]\n\\[\nCFMe(q)=\\frac{CF}{q}\n\\]\n\\[\nCVMe(q)=\\frac{CV(q)}{q}\n\\]\n\\[\nCTMe(q)=\\frac{CT(q)}{q}\n\\]\n\\[\nCTMe(q)=CFMe(q)+CVMe(q)\n\\]\n\\[\nCMg(q)=\\frac{dCT(q)}{dq}\n\\]\n\n\n\nCompetencia perfecta\n\nSi la firma produce una cantidad interior, la condición de óptimo es:\n\\[\nP=CMg(q^*)\n\\]\nLa firma opera en el corto plazo solo si cubre al menos el costo variable medio:\n\\[\nP \\geq \\min CVMe(q)\n\\]\nPor tanto, la condición de cierre es:\n\\[\nP &lt; \\min CVMe(q)\\Rightarrow q^*=0\n\\]\n\n\n\nOferta de mercado\n\nSi cada firma tiene oferta inversa:\n\\[\nP=c+dq_i\n\\]\ny existen (n) firmas idénticas:\n\\[\nq_i(P)=\\frac{P-c}{d}\n\\]\n\\[\nQ(P)=n\\frac{P-c}{d}\n\\]\nForma inversa:\n\\[\nP(Q)=c+\\frac{d}{n}Q\n\\]\n\n\n\nMonopolio lineal\n\nDemanda inversa:\n\\[\nP(Q)=a-bQ\n\\]\nIngreso total:\n\\[\nIT(Q)=P(Q)Q=aQ-bQ^2\n\\]\nIngreso marginal:\n\\[\nIMg(Q)=a-2bQ\n\\]\nCantidad monopólica:\n\\[\nIMg(Q_m)=CMg(Q_m)\n\\]\n\n\n\nComparación con competencia\n\nPrecio monopólico:\n\\[\nP_m=P(Q_m)\n\\]\nCantidad competitiva de referencia:\n\\[\nP(Q_c)=CMg(Q_c)\n\\]\nEn el caso lineal usado en los ejercicios, si (Q_c&gt;Q_m), la pérdida irrecuperable de eficiencia se representa como un área triangular:\n\\[\nPIE=\\frac{(P_m-CMg(Q_m))(Q_c-Q_m)}{2}\n\\]"
+  },
+  {
+    "objectID": "fundamentos-matematicos.html#costos-de-la-firma",
+    "href": "fundamentos-matematicos.html#costos-de-la-firma",
+    "title": "Fundamentos matemáticos",
+    "section": "Costos de la firma",
+    "text": "Costos de la firma\nPara resolver ejercicios de costos conviene separar primero la parte fija y la variable. Si (CT(q)=CF+CV(q)), el costo fijo no cambia con la producción, mientras que el costo variable sí depende de (q). El costo marginal mide cuánto aumenta el costo total al producir una unidad adicional; cuando la función es derivable, se obtiene derivando (CT(q)).\nEn funciones cuadráticas como:\n\\[\nCT(q)=F+cq+dq^2\n\\]\nse tiene:\n\\[\nCV(q)=cq+dq^2\n\\]\n\\[\nCMg(q)=c+2dq\n\\]\n\\[\nCVMe(q)=c+dq\n\\]\n\\[\nCTMe(q)=\\frac{F}{q}+c+dq\n\\]\nEl mínimo de (CVMe) es clave para la condición de cierre: si el precio cae por debajo de ese mínimo, producir genera pérdidas mayores que cerrar."
+  },
+  {
+    "objectID": "fundamentos-matematicos.html#competencia-perfecta",
+    "href": "fundamentos-matematicos.html#competencia-perfecta",
+    "title": "Fundamentos matemáticos",
+    "section": "Competencia perfecta",
+    "text": "Competencia perfecta\nUna firma competitiva es precio-aceptante. Por eso su ingreso marginal coincide con el precio de mercado y la regla de producción se escribe:\n\\[\nP=CMg(q^*)\n\\]\nEsta igualdad indica cuánto producir si la firma opera, pero no basta por sí sola. Después de encontrar (q^), hay que revisar si el precio cubre los costos variables. Si (P&lt;CVMe), la firma cierra en el corto plazo; si (CVMe(q^)P&lt;CTMe(q^*)), produce con pérdidas, porque esas pérdidas son menores que pagar todo el costo fijo sin producir."
+  },
+  {
+    "objectID": "fundamentos-matematicos.html#monopolio",
+    "href": "fundamentos-matematicos.html#monopolio",
+    "title": "Fundamentos matemáticos",
+    "section": "Monopolio",
+    "text": "Monopolio\nEl monopolista enfrenta toda la demanda de mercado. Si quiere vender más, debe bajar el precio, por lo que su ingreso marginal queda por debajo de la demanda. Con demanda lineal (P=a-bQ), el ingreso marginal tiene la misma ordenada de origen y el doble de pendiente:\n\\[\nIMg(Q)=a-2bQ\n\\]\nLa cantidad monopólica se obtiene igualando (IMg) con (CMg). Luego el precio se calcula reemplazando (Q_m) en la demanda. La comparación con la cantidad competitiva muestra la pérdida irrecuperable de eficiencia cuando el monopolio restringe producción respecto del resultado eficiente."
+  },
+  {
+    "objectID": "fundamentos-matematicos.html#visualización-interactiva",
+    "href": "fundamentos-matematicos.html#visualización-interactiva",
+    "title": "Fundamentos matemáticos",
+    "section": "Visualización interactiva",
+    "text": "Visualización interactiva\n\n\n\n&lt;p class=\"interactive-kicker\"&gt;Costos de la firma&lt;/p&gt;\n&lt;h3&gt;Curvas de costos&lt;/h3&gt;\n&lt;p&gt;Cargando controles de costos.&lt;/p&gt;\n\n\n\n\n&lt;p class=\"interactive-kicker\"&gt;Monopolio lineal&lt;/p&gt;\n&lt;h3&gt;Demanda, ingreso marginal y costo marginal&lt;/h3&gt;\n&lt;p&gt;Cargando controles de monopolio.&lt;/p&gt;"
+  },
+  {
+    "objectID": "fundamentos-matematicos.html#ejercicios-resueltos",
+    "href": "fundamentos-matematicos.html#ejercicios-resueltos",
+    "title": "Fundamentos matemáticos",
+    "section": "Ejercicios resueltos",
+    "text": "Ejercicios resueltos\n\nEjercicio resuelto 1: oferta individual y oferta de mercado\nFuente base: Repaso_Control_4.pdf.\nUna firma competitiva tiene:\n\\[\nCT(q)=20+2q+q^2\n\\]\n\nCalcule (CMg(q)).\nObtenga la oferta individual.\nSi hay 100 firmas idénticas, obtenga la oferta de mercado.\n\n\n\nVer respuesta paso a paso\n\nEl costo marginal se obtiene derivando el costo total:\n\\[\nCMg(q)=\\frac{dCT}{dq}=2+2q\n\\]\nEn competencia perfecta, la firma produce donde (P=CMg(q)):\n\\[\nP=2+2q\n\\]\nDespejando la oferta individual:\n\\[\nq(P)=\\frac{P-2}{2}\n\\]\nSi hay 100 firmas idénticas, se suman horizontalmente sus ofertas:\n\\[\nQ(P)=100\\cdot\\frac{P-2}{2}=50(P-2)\n\\]\nForma inversa de la oferta de mercado:\n\\[\nP=2+\\frac{1}{50}Q\n\\]\n\n\n\nEjercicio resuelto 2: cierre de corto plazo\nFuente base: Control 4 P2022.pdf.\nUna firma tiene:\n\\[\nCT(q)=q^2+5q+50\n\\]\n\\[\nCMg(q)=2q+5\n\\]\nEnfrenta (P=15).\n\nEncuentre (q^*).\nCalcule el beneficio.\nDetermine si debe cerrar.\n\n\n\nVer respuesta paso a paso\n\nPrimero se aplica la condición de óptimo para una firma competitiva:\n\\[\nP=CMg(q)\n\\]\n\\[\n15=2q+5\n\\]\n\\[\nq^*=5\n\\]\nIngreso total:\n\\[\nIT=15\\cdot 5=75\n\\]\nCosto total en (q=5):\n\\[\nCT(5)=5^2+5(5)+50=100\n\\]\nBeneficio:\n\\[\n\\pi=IT-CT=75-100=-25\n\\]\nAunque la firma tiene pérdidas, no necesariamente debe cerrar. El costo variable es:\n\\[\nCV(q)=q^2+5q\n\\]\n\\[\nCV(5)=5^2+5(5)=50\n\\]\nComo:\n\\[\nIT=75&gt;CV(5)=50\n\\]\nconviene producir. La firma pierde (25), pero si cerrara perdería el costo fijo completo, (50).\n\n\n\nEjercicio resuelto 3: monopolio, precio, cantidad, PIE y beneficio\nFuente base: Control 4 P2013.pdf.\nUn monopolio enfrenta:\n\\[\nP=400-2Q\n\\]\nSu costo total es:\n\\[\nCT=3Q^2+20\n\\]\nPor tanto:\n\\[\nCMg=6Q\n\\]\ny el ingreso marginal es:\n\\[\nIMg=400-4Q\n\\]\n\nEncuentre (Q_m) y (P_m).\nCalcule la cantidad competitiva de referencia.\nCalcule la pérdida irrecuperable de eficiencia.\nCalcule el beneficio económico del monopolio.\n\n\n\nVer respuesta paso a paso\n\nEl monopolio maximiza beneficio donde:\n\\[\nIMg=CMg\n\\]\n\\[\n400-4Q=6Q\n\\]\n\\[\n400=10Q\n\\]\n\\[\nQ_m=40\n\\]\nEl precio monopólico se obtiene en la demanda:\n\\[\nP_m=400-2(40)=320\n\\]\nLa cantidad competitiva de referencia iguala demanda y costo marginal:\n\\[\n400-2Q=6Q\n\\]\n\\[\nQ_c=50\n\\]\nPara el alto del triángulo de pérdida irrecuperable se usa la brecha entre (P_m) y (CMg(Q_m)). Como en el óptimo monopólico (CMg(Q_m)=IMg(Q_m)):\n\\[\nCMg(40)=6(40)=240\n\\]\nLa pérdida irrecuperable de eficiencia es:\n\\[\nPIE=\\frac{(320-240)(50-40)}{2}=400\n\\]\nEl beneficio económico es:\n\\[\n\\pi=P_mQ_m-CT(Q_m)\n\\]\n\\[\n\\pi=320(40)-[3(40)^2+20]\n\\]\n\\[\n\\pi=12800-4820=7980\n\\]"
+  },
+  {
+    "objectID": "fundamentos-matematicos.html#ejercicios-propuestos",
+    "href": "fundamentos-matematicos.html#ejercicios-propuestos",
+    "title": "Fundamentos matemáticos",
+    "section": "Ejercicios propuestos",
+    "text": "Ejercicios propuestos\n\nEjercicio propuesto 1: ingreso marginal con demanda lineal\nFuente base: capítulo oficial de monopolio.\nUn monopolista enfrenta:\n\\[\nP=100-2Q\n\\]\nObtenga (IT(Q)) e (IMg(Q)).\n\n\nVer respuesta\n\nEl ingreso total es:\n\\[\nIT(Q)=P(Q)Q\n\\]\n\\[\nIT(Q)=(100-2Q)Q=100Q-2Q^2\n\\]\nEl ingreso marginal es la derivada del ingreso total:\n\\[\nIMg(Q)=\\frac{dIT}{dQ}=100-4Q\n\\]\n\n\n\nEjercicio propuesto 2: excedente agregado de productores\nFuente base: Control 4 P2022.pdf.\nUn mercado competitivo tiene 25 firmas idénticas. La oferta individual de corto plazo es:\n\\[\nP=5+3q\n\\]\nSi el precio de mercado es (P=17), calcule producción individual, producción total y excedente agregado de productores.\n\n\nVer respuesta\n\nProducción individual:\n\\[\n17=5+3q\n\\]\n\\[\nq=4\n\\]\nProducción total:\n\\[\nQ=25\\cdot 4=100\n\\]\nEl excedente del productor de cada firma es el área triangular entre el precio y la oferta:\n\\[\nEP_i=\\frac{(17-5)\\cdot 4}{2}=24\n\\]\nExcedente agregado:\n\\[\nEAP=25\\cdot 24=600\n\\]\n\n\n\nEjercicio propuesto 3: precio de largo plazo\nFuente base: Control 4 P2022.pdf.\nEn un mercado competitivo de largo plazo con libre entrada, todas las firmas tienen:\n\\[\nCT(q)=4q^3-16q^2+60q\n\\]\nEncuentre el costo medio y el precio de equilibrio de largo plazo.\n\n\nVer respuesta\n\nEl costo medio es:\n\\[\nCTMe(q)=\\frac{CT(q)}{q}=4q^2-16q+60\n\\]\nCon libre entrada, el precio de largo plazo corresponde al mínimo del costo medio. Derivamos:\n\\[\n\\frac{dCTMe}{dq}=8q-16\n\\]\nIgualando a cero:\n\\[\n8q-16=0\n\\]\n\\[\nq=2\n\\]\nEvaluamos el costo medio:\n\\[\nCTMe(2)=4(2)^2-16(2)+60=44\n\\]\nPor tanto:\n\\[\nP^*=44\n\\]\n\n\n\nEjercicio propuesto 4: producir con pérdidas\nFuente base: Repaso_Control_4.pdf y capítulo oficial de competencia perfecta.\nExplique por qué una firma competitiva con pérdidas puede seguir produciendo en el corto plazo.\n\n\nVer respuesta\n\nEn el corto plazo, el costo fijo debe pagarse aunque la firma produzca cero. Por eso la comparación relevante no es solo si (&lt;0), sino si producir permite cubrir los costos variables.\nSi:\n\\[\nCVMe(q^*)\\leq P&lt;CTMe(q^*)\n\\]\nla firma tiene pérdidas, pero produce porque sus ingresos cubren los costos variables y una parte del costo fijo. Si cerrara, perdería todo el costo fijo. En cambio, si:\n\\[\nP&lt;\\min CVMe(q)\n\\]\nconviene cerrar.\n\n\n\nEjercicio propuesto 5: monopolio y tramo inelástico\nFuente base: Repaso_Control_4.pdf.\nExplique por qué un monopolista con demanda lineal no produce en el tramo inelástico de la demanda.\n\n\nVer respuesta\n\nEn el tramo inelástico, el ingreso marginal es negativo. Si el monopolista reduce la cantidad, el ingreso total aumenta y el costo total disminuye. Ambas fuerzas elevan el beneficio, por lo que producir en el tramo inelástico no puede ser óptimo.\nCon demanda lineal, el monopolista elige una cantidad donde:\n\\[\nIMg(Q)=CMg(Q)\n\\]\nComo normalmente (CMg(Q)), el óptimo relevante debe estar donde (IMg(Q)), es decir, en el tramo elástico de la demanda."
+  },
+  {
+    "objectID": "fundamentos-matematicos.html#referencias",
+    "href": "fundamentos-matematicos.html#referencias",
+    "title": "Fundamentos matemáticos",
+    "section": "Referencias",
+    "text": "Referencias\n\nMaterial oficial del curso: material_estudio/Capítulo 10 - Los costes (2).pdf.\nMaterial oficial del curso: material_estudio/Capítulo 11 - La competencia perfecta (2).pdf.\nMaterial oficial del curso: material_estudio/Capítulo 12 - El monopolio (2).pdf.\nMaterial oficial del curso: material_estudio/Control 4 P2013.pdf.\nMaterial oficial del curso: material_estudio/Control 4 P2022.pdf.\nMaterial oficial del curso: material_estudio/Repaso_Control_4.pdf."
+  }
+]
